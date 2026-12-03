@@ -1,0 +1,54 @@
+<svg width="960" height="230" viewBox="0 0 960 230" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="230" fill="#191716"/>
+  <rect x="0.5" y="0.5" width="959" height="229" fill="none" stroke="rgba(238,231,215,0.18)"/>
+  <text x="24" y="34" font-family="monospace" font-size="13" fill="#EEE7D7" letter-spacing="1.5">SLICE SOCIETY — MEASURED PALETTE &amp; WCAG CONTRAST</text>
+  
+        <g>
+          <rect x="24" y="54" width="142" height="92" fill="#FAE9D1" stroke="rgba(18,17,16,0.2)" />
+          <text x="32" y="134" font-family="monospace" font-size="11" font-weight="bold" fill="#121110">47.2%</text>
+          <text x="24" y="164" font-family="monospace" font-size="12" font-weight="bold" fill="#EEE7D7">#FAE9D1</text>
+          <text x="24" y="180" font-family="monospace" font-size="10" fill="#B8B0A0">RGB(250,233,209)</text>
+          <text x="24" y="195" font-family="monospace" font-size="10" fill="#B8B0A0">C0 M7 Y16 K2</text>
+          <text x="24" y="211" font-family="monospace" font-size="10" fill="#968E7F">AA: W 1.19:1 / B 15.84:1</text>
+        </g>
+        <g>
+          <rect x="178" y="54" width="142" height="92" fill="#F7CB93" stroke="rgba(18,17,16,0.2)" />
+          <text x="186" y="134" font-family="monospace" font-size="11" font-weight="bold" fill="#121110">20.4%</text>
+          <text x="178" y="164" font-family="monospace" font-size="12" font-weight="bold" fill="#EEE7D7">#F7CB93</text>
+          <text x="178" y="180" font-family="monospace" font-size="10" fill="#B8B0A0">RGB(247,203,147)</text>
+          <text x="178" y="195" font-family="monospace" font-size="10" fill="#B8B0A0">C0 M18 Y40 K3</text>
+          <text x="178" y="211" font-family="monospace" font-size="10" fill="#968E7F">AA: W 1.51:1 / B 12.5:1</text>
+        </g>
+        <g>
+          <rect x="332" y="54" width="142" height="92" fill="#E2770A" stroke="rgba(18,17,16,0.2)" />
+          <text x="340" y="134" font-family="monospace" font-size="11" font-weight="bold" fill="#F4EFE6">6.4%</text>
+          <text x="332" y="164" font-family="monospace" font-size="12" font-weight="bold" fill="#EEE7D7">#E2770A</text>
+          <text x="332" y="180" font-family="monospace" font-size="10" fill="#B8B0A0">RGB(226,119,10)</text>
+          <text x="332" y="195" font-family="monospace" font-size="10" fill="#B8B0A0">C0 M47 Y96 K11</text>
+          <text x="332" y="211" font-family="monospace" font-size="10" fill="#968E7F">AA: W 3.05:1 / B 6.18:1</text>
+        </g>
+        <g>
+          <rect x="486" y="54" width="142" height="92" fill="#F8BF59" stroke="rgba(18,17,16,0.2)" />
+          <text x="494" y="134" font-family="monospace" font-size="11" font-weight="bold" fill="#121110">5.9%</text>
+          <text x="486" y="164" font-family="monospace" font-size="12" font-weight="bold" fill="#EEE7D7">#F8BF59</text>
+          <text x="486" y="180" font-family="monospace" font-size="10" fill="#B8B0A0">RGB(248,191,89)</text>
+          <text x="486" y="195" font-family="monospace" font-size="10" fill="#B8B0A0">C0 M23 Y64 K3</text>
+          <text x="486" y="211" font-family="monospace" font-size="10" fill="#968E7F">AA: W 1.67:1 / B 11.31:1</text>
+        </g>
+        <g>
+          <rect x="640" y="54" width="142" height="92" fill="#FAA51A" stroke="rgba(18,17,16,0.2)" />
+          <text x="648" y="134" font-family="monospace" font-size="11" font-weight="bold" fill="#121110">5.1%</text>
+          <text x="640" y="164" font-family="monospace" font-size="12" font-weight="bold" fill="#EEE7D7">#FAA51A</text>
+          <text x="640" y="180" font-family="monospace" font-size="10" fill="#B8B0A0">RGB(250,165,26)</text>
+          <text x="640" y="195" font-family="monospace" font-size="10" fill="#B8B0A0">C0 M34 Y90 K2</text>
+          <text x="640" y="211" font-family="monospace" font-size="10" fill="#968E7F">AA: W 2.01:1 / B 9.4:1</text>
+        </g>
+        <g>
+          <rect x="794" y="54" width="142" height="92" fill="#612A22" stroke="rgba(18,17,16,0.2)" />
+          <text x="802" y="134" font-family="monospace" font-size="11" font-weight="bold" fill="#F4EFE6">2.8%</text>
+          <text x="794" y="164" font-family="monospace" font-size="12" font-weight="bold" fill="#EEE7D7">#612A22</text>
+          <text x="794" y="180" font-family="monospace" font-size="10" fill="#B8B0A0">RGB(97,42,34)</text>
+          <text x="794" y="195" font-family="monospace" font-size="10" fill="#B8B0A0">C0 M57 Y65 K62</text>
+          <text x="794" y="211" font-family="monospace" font-size="10" fill="#968E7F">AA: W 11.27:1 / B 1.67:1</text>
+        </g>
+</svg>

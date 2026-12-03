@@ -1,0 +1,30 @@
+<svg width="864" height="1080" viewBox="0 0 864 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="864" height="1080" fill="#191716"/>
+  <!-- Outer margin frame -->
+  <rect x="44" y="54" width="776" height="972" fill="none" stroke="rgba(238,231,215,0.22)" stroke-dasharray="6 4"/>
+  <!-- Corner botanical watermark zones -->
+  <circle cx="145" cy="185" r="95" fill="none" stroke="#F5A31A" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="145" y="185" text-anchor="middle" font-family="monospace" font-size="13" fill="#F5A31A">WATERMARK CORNERS</text>
+  <rect x="570" y="170" width="260" height="145" fill="none" stroke="#F5A31A" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <!-- Horizontal ground plane -->
+  <line x1="44" y1="680" x2="820" y2="680" stroke="#EEE7D7" stroke-width="1.5"/>
+  <text x="54" y="670" font-family="monospace" font-size="12" fill="#B8B0A0">SURFACE HORIZON (63% H)</text>
+  <!-- 4 Bottle Bounding Silhouettes (matching stepped perspective) -->
+  <rect x="56" y="310" width="185" height="378" fill="rgba(166,76,122,0.18)" stroke="#D48CB0" stroke-width="2"/>
+  <text x="148" y="495" text-anchor="middle" font-family="monospace" font-size="13" fill="#EEE7D7">GRAPE</text>
+  <rect x="218" y="352" width="212" height="408" fill="rgba(245,163,26,0.18)" stroke="#F5A31A" stroke-width="2.5"/>
+  <text x="324" y="555" text-anchor="middle" font-family="monospace" font-size="13" fill="#EEE7D7">ORANGE (LEAD)</text>
+  <rect x="430" y="325" width="198" height="390" fill="rgba(255,184,0,0.14)" stroke="#FFB800" stroke-width="2"/>
+  <text x="529" y="515" text-anchor="middle" font-family="monospace" font-size="13" fill="#EEE7D7">MANGO</text>
+  <rect x="628" y="318" width="194" height="370" fill="rgba(229,224,80,0.14)" stroke="#E5E050" stroke-width="2"/>
+  <text x="725" y="495" text-anchor="middle" font-family="monospace" font-size="13" fill="#EEE7D7">PINEAPPLE</text>
+  <!-- Shared Label Baseline Zone -->
+  <line x1="80" y1="535" x2="790" y2="535" stroke="#FF6B35" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="432" y="524" text-anchor="middle" font-family="monospace" font-size="12" fill="#FF6B35">CREST + WORDMARK AXIS</text>
+  <!-- Bottom 4-column Caption Grid -->
+  <line x1="65" y1="810" x2="800" y2="810" stroke="rgba(238,231,215,0.45)" stroke-width="1.5"/>
+  <text x="432" y="838" text-anchor="middle" font-family="monospace" font-size="13" fill="#EEE7D7">4-COLUMN FLAVOUR CAPTION BASELINE (75% H)</text>
+  <!-- Brand Lockup Corner Anchor -->
+  <rect x="615" y="925" width="185" height="90" fill="rgba(245,163,26,0.18)" stroke="#F5A31A" stroke-width="2"/>
+  <text x="707" y="975" text-anchor="middle" font-family="monospace" font-size="12" fill="#F5A31A">CORNER LOCKUP</text>
+</svg>

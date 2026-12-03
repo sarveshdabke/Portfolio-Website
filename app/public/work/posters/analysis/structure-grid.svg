@@ -1,0 +1,34 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="540" fill="#191716"/>
+  <text x="28" y="34" font-family="monospace" font-size="14" fill="#EEE7D7">POSTER SERIES — COMPOSITIONAL ARMATURES</text>
+  <!-- 1 Wavelength -->
+  <g transform="translate(28, 60)">
+    <rect width="208" height="260" fill="none" stroke="#EEE7D7"/>
+    <polygon points="108,0 208,0 208,162" fill="rgba(30,60,255,0.28)" stroke="#4466FF"/>
+    <path d="M0 148 Q52 106 104 148 T208 148" stroke="#4466FF" stroke-width="6" fill="none"/>
+    <text x="104" y="286" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">WAVELENGTH: WAVE BAND + WEDGE</text>
+  </g>
+  <!-- 2 Eclipse -->
+  <g transform="translate(260, 60)">
+    <rect width="208" height="260" fill="none" stroke="#EEE7D7"/>
+    <line x1="104" y1="12" x2="104" y2="205" stroke="#BC9856" stroke-dasharray="4 4"/>
+    <circle cx="104" cy="78" r="24" fill="none" stroke="#F5A31A" stroke-width="2"/>
+    <rect x="78" y="138" width="52" height="58" fill="none" stroke="#F5A31A"/>
+    <text x="104" y="286" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">ECLIPSE: VERTICAL SOLAR AXIS</text>
+  </g>
+  <!-- 3 Aura X -->
+  <g transform="translate(492, 60)">
+    <rect width="208" height="260" fill="none" stroke="#EEE7D7"/>
+    <rect x="72" y="54" width="64" height="106" fill="rgba(130,60,220,0.22)" stroke="#C084FC"/>
+    <polygon points="10,165 198,165 104,200" fill="none" stroke="#EEE7D7"/>
+    <text x="104" y="286" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">AURA X: 3D PEDESTAL + FRAME</text>
+  </g>
+  <!-- 4 Earth -->
+  <g transform="translate(724, 60)">
+    <rect width="208" height="260" fill="none" stroke="#EEE7D7"/>
+    <line x1="104" y1="68" x2="104" y2="232" stroke="#EEE7D7" stroke-dasharray="4 4"/>
+    <ellipse cx="64" cy="160" rx="34" ry="62" fill="rgba(100,200,80,0.2)" stroke="#9DC183"/>
+    <ellipse cx="144" cy="160" rx="34" ry="62" fill="rgba(255,100,30,0.2)" stroke="#FF6B35"/>
+    <text x="104" y="286" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">EARTH: BILATERAL DYAD</text>
+  </g>
+</svg>

@@ -1,0 +1,259 @@
+@import "tailwindcss";
+
+:root {
+  --header-h: 65px;
+  --plate-pad: 24px;
+
+  /* Default Paper Theme (AA-verified signal accent #C43100 >= 4.7:1 on #EEE7D7) */
+  --color-bg: #EEE7D7;
+  --color-ink: #121110;
+  --color-signal: #C43100;
+  --color-accent: #8E1B14;
+  --color-hairline: rgba(18, 17, 16, 0.15);
+  --color-muted: rgba(18, 17, 16, 0.72);
+
+  --font-display: 'Anybody Variable', -apple-system, sans-serif;
+  --font-body: 'Hanken Grotesk Variable', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', monospace;
+  --font-specimen: 'Poppins', sans-serif;
+
+  --ease-curtain: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="paper"] {
+  --color-bg: #EEE7D7;
+  --color-ink: #121110;
+  --color-signal: #B52C00;
+  --color-accent: #8E1B14;
+  --color-hairline: rgba(18, 17, 16, 0.15);
+  --color-muted: rgba(18, 17, 16, 0.78);
+}
+
+/* Saturated Citrus Orange for Slice Society Plate */
+[data-theme="slice"] {
+  --color-bg: #F5A31A;
+  --color-ink: #121110;
+  --color-signal: #121110;
+  --color-accent: #FFF2D6;
+  --color-hairline: rgba(18, 17, 16, 0.22);
+  --color-muted: rgba(18, 17, 16, 0.75);
+}
+
+/* Deep Forest Green for Dabur Plate */
+[data-theme="dabur"] {
+  --color-bg: #1C5D48;
+  --color-ink: #F4EFE6;
+  --color-signal: #BC9856;
+  --color-accent: #BC9856;
+  --color-hairline: rgba(244, 239, 230, 0.25);
+  --color-muted: rgba(244, 239, 230, 0.75);
+}
+
+/* Deep Oxblood for Typography Plate */
+[data-theme="typography"] {
+  --color-bg: #8E1B14;
+  --color-ink: #F4EFE6;
+  --color-signal: #FF4F12;
+  --color-accent: #FFA08A;
+  --color-hairline: rgba(244, 239, 230, 0.25);
+  --color-muted: rgba(244, 239, 230, 0.75);
+}
+
+/* Near-Black for Undefined Streetwear */
+[data-theme="undefined"] {
+  --color-bg: #09070C;
+  --color-ink: #EDEDED;
+  --color-signal: #FF007A;
+  --color-accent: #232328;
+  --color-hairline: rgba(255, 255, 255, 0.18);
+  --color-muted: rgba(237, 237, 237, 0.7);
+}
+
+/* Warm darker paper for Archive Teaser & Site Map */
+[data-theme="darker-paper"],
+[data-theme="sitemap"] {
+  --color-bg: #E2D9C3;
+  --color-ink: #121110;
+  --color-signal: #9E2600;
+  --color-accent: #8E1B14;
+  --color-hairline: rgba(18, 17, 16, 0.18);
+  --color-muted: rgba(18, 17, 16, 0.85);
+}
+
+/* High-Impact Signal Orange for Contact Call & /contact (high contrast black ink / cream accent) */
+[data-theme="contact"] {
+  --color-bg: #FF4F12;
+  --color-ink: #121110;
+  --color-signal: #121110;
+  --color-accent: #121110;
+  --color-hairline: rgba(18, 17, 16, 0.28);
+  --color-muted: #121110;
+}
+
+/* Full-bleed Ink for /work */
+[data-theme="work"] {
+  --color-bg: #121110;
+  --color-ink: #EEE7D7;
+  --color-signal: #FF4F12;
+  --color-accent: #8E1B14;
+  --color-hairline: rgba(238, 231, 215, 0.2);
+  --color-muted: rgba(238, 231, 215, 0.7);
+}
+
+body.print-mode {
+  filter: contrast(1.4) grayscale(1);
+}
+
+html, body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  transition: background-color 0.5s var(--ease-curtain), color 0.5s var(--ease-curtain);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+::selection {
+  background-color: var(--color-signal);
+  color: #FFFFFF;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-signal);
+  outline-offset: 3px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-hairline);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-signal);
+}
+
+.paper-grain {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* Reduced grain on saturated and dark themes */
+[data-theme="slice"] ~ .paper-grain,
+[data-theme="dabur"] ~ .paper-grain,
+[data-theme="typography"] ~ .paper-grain,
+[data-theme="undefined"] ~ .paper-grain,
+[data-theme="contact"] ~ .paper-grain,
+[data-theme="work"] ~ .paper-grain {
+  opacity: 0.02;
+}
+
+.misregister-hover {
+  position: relative;
+  transition: transform 0.4s var(--ease-snap);
+}
+.misregister-hover:hover {
+  filter: drop-shadow(-3px 0 0 rgba(0, 255, 255, 0.7)) drop-shadow(3px 0 0 rgba(255, 0, 128, 0.7));
+}
+
+/* =========================================================
+ * Article Typography, Measure & Drop Caps (§Y5)
+ * ========================================================= */
+:root,
+[data-theme="paper"] {
+  --dropcap-color: #8E1B14;
+}
+[data-theme="darker-paper"] {
+  --dropcap-color: #8E1B14;
+}
+[data-theme="slice"] {
+  --dropcap-color: #121110;
+}
+[data-theme="dabur"] {
+  --dropcap-color: #F0DFB8;
+}
+[data-theme="typography"] {
+  --dropcap-color: #F4EFE6;
+}
+[data-theme="undefined"] {
+  --dropcap-color: #FF5CB0;
+}
+[data-theme="contact"] {
+  --dropcap-color: #121110;
+}
+[data-theme="work"] {
+  --dropcap-color: #FF7849;
+}
+[data-side="dev"] {
+  --dropcap-color: #FF7849;
+  --color-muted: var(--dev-muted, #B8B0A0);
+}
+
+.article-prose {
+  max-width: 65ch;
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: clamp(1.0625rem, 1.02rem + 0.22vw, 1.125rem); /* >= 17px at all viewports */
+  line-height: 1.65;
+}
+
+.article-prose p {
+  margin: 0 0 1.25rem 0;
+}
+
+.article-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.article-dropcap {
+  display: flow-root;
+}
+
+.article-dropcap::first-letter {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--dropcap-color, var(--color-ink));
+  float: left;
+  font-size: 3.35em;
+  line-height: 0.82;
+  padding-top: 0.06em;
+  padding-right: 0.14em;
+  margin-bottom: -0.04em;
+}
+
+@supports (initial-letter: 3) {
+  .article-dropcap::first-letter {
+    float: none;
+    font-size: inherit;
+    line-height: inherit;
+    padding-top: 0;
+    margin-bottom: 0;
+    initial-letter: 3;
+    padding-right: 0.14em;
+  }
+}

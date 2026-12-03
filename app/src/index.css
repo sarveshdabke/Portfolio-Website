@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --color-paper: #EEE7D7;
+  --color-ink: #121110;
+  --color-signal: #B52C00;
+  --color-oxblood: #8E1B14;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}

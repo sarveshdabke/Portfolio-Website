@@ -1,0 +1,65 @@
+/**
+ * Isolated Dev-Side Styles & Tokens (§X5, §X6)
+ * Loaded ONLY by lazy-loaded DevApp. Never bundled into the design side.
+ */
+
+[data-side="dev"] {
+  --dev-bg: #121110;
+  --dev-panel: #191716;
+  --dev-surface: #211E1C;
+  --dev-hover: #2B2724;
+  --dev-line: rgba(238, 231, 215, 0.14);
+  --dev-line-strong: rgba(238, 231, 215, 0.28);
+
+  --dev-text: #EEE7D7;
+  --dev-muted: #B8B0A0;
+  --dev-dim: #968E7F;
+
+  /* Same print accent hue tuned for >= 5.7:1 AA contrast on dark ink surfaces */
+  --dev-accent: #FF6B35;
+  --dev-accent-soft: rgba(255, 107, 53, 0.14);
+
+  /* Muted on-brand syntax highlighting palette (all >= 5.5:1 on #191716) */
+  --dev-syn-orange: #FF7849;
+  --dev-syn-sand: #E6C78A;
+  --dev-syn-sage: #9DC183;
+  --dev-syn-rose: #E0919E;
+  --dev-syn-paper: #D8CFC0;
+
+  --dev-radius: 3px;
+  --dev-font-code: 'IBM Plex Mono', 'Courier New', monospace;
+
+  /* Override global bg/ink vars cleanly while on dev side */
+  --color-bg: var(--dev-bg);
+  --color-ink: var(--dev-text);
+  --color-signal: var(--dev-accent);
+  --color-hairline: var(--dev-line);
+}
+
+[data-side="dev"] body {
+  background-color: var(--dev-bg);
+  color: var(--dev-text);
+  font-family: var(--font-body);
+}
+
+/* Native pane scrolling on dev side (Lenis disabled per §X6) */
+[data-side="dev"] .dev-scroll-pane {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--dev-line-strong) transparent;
+}
+
+/* Subtle inverted grain overlay matched to dev ink */
+[data-side="dev"] .dev-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.035;
+  background-image: radial-gradient(rgba(238, 231, 215, 0.65) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+.dev-mono {
+  font-family: var(--dev-font-code);
+}

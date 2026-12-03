@@ -1,0 +1,75 @@
+{
+  "slug": "logos",
+  "title": "Logomarks & Marks",
+  "ownerNotes": {
+    "discovery": "",
+    "strategy": "",
+    "iteration": "",
+    "execution": "",
+    "validation": "",
+    "handoff": ""
+  },
+  "stages": [
+    {
+      "key": "discovery",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "This archive brings together eight identity marks built across distinct categories, from herbal tea and eye care to construction, home kitchens, media, and fast-moving consumer goods. Six appear as independent brand concepts, while two rework household brands.",
+        "Because no written client briefs or rough sketches survive inside source-assets/process/logos/, our framing starts directly from the eight finished plates. Sorting them by geometry reveals an explicit goal across the batch: express each business idea in one distinct icon paired with a tailored wordmark."
+      ],
+      "bullets": [
+        { "text": "Two marks ship as pure resolution-independent SVG vectors: Brewleaf and Wirex Optics (listed as Wirey Optics in metadata).", "provenance": "measured" },
+        { "text": "Colgate Concept and Britannia Concept are strictly unofficial redesign studies not affiliated with either brand.", "provenance": "design" }
+      ]
+    },
+    {
+      "key": "strategy",
+      "provenance": ["derived", "design"],
+      "paragraphs": [
+        "Every logo on the page uses a vertical lockup stack with an icon sitting cleanly above centred type, except Colgate Concept which aligns the shield horizontally beside its wordmark. That consistent hierarchy lets visitors compare silhouette clarity across wildly different industries.",
+        "Rather than forcing one rigid style onto every brand, each concept matches geometric complexity to tone. Heavy isometric angles power Nexit Construction, smooth leaf splines soften Brewleaf, and five seated figures warm up Aunty Didi's Kitchen."
+      ]
+    },
+    {
+      "key": "iteration",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Looking closely at the SVG source code reveals deliberate refinement inside the vector marks. Brewleaf isolates its upper sprout (#A5C845), lower right leaf (#A8CC41), and split left frond (#36783D) into crisp negative-space gaps so shapes never muddle together. Wirex Optics weaves gold crescent orbits (#B9974D) behind its sharp diagonal monogram.",
+        "Visual inspection also caught a real naming mismatch between the files and archive labels. Inside Frame 28.svg, the drawn capitals literally spell WIREX OPTICS, whereas project metadata prints Wirey Optics. Flagging this directly keeps the record honest until Sarvesh confirms the spelling."
+      ]
+    },
+    {
+      "key": "execution",
+      "provenance": ["design", "measured"],
+      "paragraphs": [
+        "Each plate uses disciplined two- or three-colour palettes against clean white fields (#FFFFFF averages 88.1% canvas area across sheets). Nexit relies strictly on crimson red (#B50704) and solid black, StarTimes pairs bold yellow with navy blue, and Colgate shifts wordmark colour across the final two letters.",
+        "Testing how these marks sit on alternate stocks directly motivates the interactive Paper Stock, Carbon Ink, and Signal Orange substrate toggle above. Six marks arrive as white-backed rasters rather than transparent SVGs, so switching dark backgrounds exposes which ones need knockout exports."
+      ],
+      "bullets": [
+        { "text": "Bakers Kitchen builds a brown semicircular oven dome housing a scored loaf and centred heart.", "provenance": "design" },
+        { "text": "Aunty Didi's Kitchen arranges five figures around a smiling orange table packed with illustrated plates.", "provenance": "design" },
+        { "text": "Britannia Concept frames a five-grain gold wheat sheaf inside a maroon concentric diamond ring.", "provenance": "design" }
+      ]
+    },
+    {
+      "key": "validation",
+      "provenance": ["measured", "derived"],
+      "paragraphs": [
+        "Downscaling all eight marks to 64px in our test contact sheets exposes clear winners and real micro-scale risks. Colgate's bold shield, Nexit's crimson block, and Brewleaf's three leaf strokes stay readable at tiny icon sizes. Measured crimson (#B50704) holds 7.01:1 AAA contrast on white paper.",
+        "By contrast, high-detail illustrative marks lose internal structure under heavy reduction. Aunty Didi's miniature tabletop dishes turn into warm noise at small favicon scales. Similarly, Bakers Kitchen's fine white lines inside the bread crust and Britannia's thin outer lattice tighten quickly below 32px."
+      ],
+      "bullets": [
+        { "text": "Nexit Construction holds strong negative-space contrast even when stripped to pure greyscale luminance.", "provenance": "measured" },
+        { "text": "Under Deuteranopia simulations, StarTimes yellow-vs-navy stars keep higher luminance contrast than red-heavy marks.", "provenance": "measured" }
+      ]
+    },
+    {
+      "key": "handoff",
+      "provenance": ["measured", "derived"],
+      "paragraphs": [
+        "Shipping this collection into production websites or printed packaging requires splitting raster plates from clean vector masters. Brewleaf and Wirex Optics already carry crisp mathematical bezier paths ready for inline web icons, signage, or foil stamping without resolution loss.",
+        "Before using Nexit, Bakers Kitchen, Aunty Didi's, StarTimes, or concept rebrands on coloured apparel or dark UI headers, the six raster images need transparent SVG recreations. We have asked Sarvesh to confirm original briefs and final spellings for every piece."
+      ]
+    }
+  ]
+}

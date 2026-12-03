@@ -1,0 +1,75 @@
+{
+  "slug": "posters",
+  "title": "Poster Series",
+  "ownerNotes": {
+    "discovery": "",
+    "strategy": "",
+    "iteration": "",
+    "execution": "",
+    "validation": "",
+    "handoff": ""
+  },
+  "stages": [
+    {
+      "key": "discovery",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Unlike the numbered Monsoon typography study, this four-poster set spans four completely separate genres: electronic music, cinema, luxury perfume, and forest awareness. Grouping all four together lets visitors study how mood shifts layout geometry. One look separates loud rave kinetics from calm cinema tension.",
+        "Since source-assets/process/posters/ holds no prior briefs or client notes, framing comes straight from each poster's surface copy. Every print acts as a standalone one-sheet engineered to stop a fast feed scroll through high-contrast imagery."
+      ]
+    },
+    {
+      "key": "strategy",
+      "provenance": ["derived", "design"],
+      "paragraphs": [
+        "Each composition builds its own framing skeleton tuned to its brief. Wavelength cuts diagonally across the top-right corner with a heavy black triangle while rippling horizontally through the center. Eclipse locks every graphic element down a central shaft of amber solar light.",
+        "Aura X places its dark bottle atop an isometric grey plinth, framing lower display type inside a slim rounded keyline. Earth Can't Breathe uses symmetrical split storytelling, wrapping glowing forest-versus-fire artwork inside a clean forest-green border."
+      ],
+      "bullets": [
+        { "text": "All four posters stay locked at vertical 4:5 ratios (1080x1350px) suited to social feeds.", "provenance": "measured" },
+        { "text": "Shared colophon headers disappear here because each print speaks for its own campaign.", "provenance": "derived" }
+      ]
+    },
+    {
+      "key": "iteration",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Comparing all four designs side by side highlights deliberate shifts between technical noise and classical restraint. Wavelength borrows hardware synth cues like crosshairs, 089.4 frequency figures, and side coordinates. Electric blue glyph fills punctuate the heavy silver wave.",
+        "Eclipse, Aura X, and Earth Can't Breathe trade block grotesks for clean transitional serifs. Hairline corner dividers, small sunburst accents on Aura X, and generous letter-spacing establish dramatic breathing room before the viewer reaches small billing lines."
+      ]
+    },
+    {
+      "key": "execution",
+      "provenance": ["design", "measured"],
+      "paragraphs": [
+        "Wavelength runs a chrome 3D waveform across pale textured ground (#F2EDEA occupies 48.5% of the frame), spotlighting final letters E and H in cobalt blue. Eclipse plunges the canvas into midnight violet behind a glowing solar halo and bowler silhouette.",
+        "Aura X suspends an amethyst flacon above stark white cube lighting to build architectural depth. Earth Can't Breathe states its conservation message visually in one beat: lush tree branches fill the left lung while fire consumes splintered trunks on the right."
+      ],
+      "bullets": [
+        { "text": "Wavelength bills Lena Void, Phantom Circuit, Kilowatt, and Nox & The Static across its lower band.", "provenance": "design" },
+        { "text": "Eclipse pairs wide serif display lettering with A Meridian Picture Presentation billing above.", "provenance": "design" },
+        { "text": "Earth Can't Breathe balances its stacked serif title against two quiet conservation lines at the base.", "provenance": "design" }
+      ]
+    },
+    {
+      "key": "validation",
+      "provenance": ["measured", "derived"],
+      "paragraphs": [
+        "Greyscale luminance tests show strong focal silhouettes across all four sheets even without colour. Liquid chrome reflections on Wavelength and twin lung shapes on Earth Can't Breathe preserve readability under monochrome conversion. Strong central anchors prevent visual clutter.",
+        "Scaling these posters down to 120px and 360px cards reveals small-text limits on three plates. Muted billing text (NOX & THE STATIC on Wavelength, small violet copy on Aura X, and dark director lines on Eclipse) dims sharply on small cards."
+      ],
+      "bullets": [
+        { "text": "Primary black ink on Wavelength (#020203) measures 16.84:1 contrast against warm paper stock.", "provenance": "measured" },
+        { "text": "Deuteranopia testing on Earth Can't Breathe separates living vs burning lungs through bright orange-vs-dark shadow contrast.", "provenance": "measured" }
+      ]
+    },
+    {
+      "key": "handoff",
+      "provenance": ["derived", "design"],
+      "paragraphs": [
+        "Preparing any of these standalone prints for venue lithography or crisp small previews requires minor brightness tweaks on quiet credits. Raising muted subtitle luminance by roughly 15% on dark posters keeps billings sharp without distracting from hero art.",
+        "Display and serif letterforms appear rooted in geometric sans and classical serif families (Trajan or Cormorant class). Confirming exact commercial typeface names remains open for Sarvesh in our project questions ledger."
+      ]
+    }
+  ]
+}

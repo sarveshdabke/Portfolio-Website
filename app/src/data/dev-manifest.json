@@ -1,0 +1,922 @@
+{
+  "dev-applypulse-applypulse-automation": {
+    "id": "dev-applypulse-applypulse-automation",
+    "project": "applypulse",
+    "src": "/dev/applypulse/applypulse-automation-1918w.webp",
+    "srcset": "/dev/applypulse/applypulse-automation-480w.webp 480w, /dev/applypulse/applypulse-automation-960w.webp 960w, /dev/applypulse/applypulse-automation-1600w.webp 1600w, /dev/applypulse/applypulse-automation-1918w.webp 1918w",
+    "widthMap": {
+      "480": "/dev/applypulse/applypulse-automation-480w.webp",
+      "960": "/dev/applypulse/applypulse-automation-960w.webp",
+      "1600": "/dev/applypulse/applypulse-automation-1600w.webp",
+      "1918": "/dev/applypulse/applypulse-automation-1918w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1918
+    ],
+    "width": 1918,
+    "height": 1078,
+    "aspectRatio": 1.7792,
+    "dominantColor": "#181818",
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASoXAA0APzmIulQvKSWjMAgB4CcJZwAAV9+oe0vXpew3At1AAP7ZXGRO7EDJrNTFD1KZPOZOdwsRZ9BVJZTIDfZ4mfCGCgAA",
+    "alt": "ApplyPulse n8n workflow canvas showing Email Classifier, Auto Follow-up, and Weekly Digest flows."
+  },
+  "dev-arogyalink-book_opd_appointment": {
+    "id": "dev-arogyalink-book_opd_appointment",
+    "project": "arogyalink",
+    "src": "/dev/arogyalink/book_opd_appointment-1080w.webp",
+    "srcset": "/dev/arogyalink/book_opd_appointment-480w.webp 480w, /dev/arogyalink/book_opd_appointment-960w.webp 960w, /dev/arogyalink/book_opd_appointment-1080w.webp 1080w",
+    "widthMap": {
+      "480": "/dev/arogyalink/book_opd_appointment-480w.webp",
+      "960": "/dev/arogyalink/book_opd_appointment-960w.webp",
+      "1080": "/dev/arogyalink/book_opd_appointment-1080w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 2211,
+    "aspectRatio": 0.4885,
+    "dominantColor": "#f8f8f8",
+    "placeholder": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBQCdASoYADEAPyl+uFOuKCWit/VcAcAlCUAZHqGYK1CoWAV5wtFhw9HeLoGOEs/222aAAPfZj2AlIkdhMX87PeK/HKIXzarnqLK+QAffu9IAHZvdWhhu4JW2bwoMqswqDFjUeQSxtw5T256+aHlQ+awv5sMRIoZ4ujNvGkQYQmv/rXvipdlRZSvBP1Yt+C/xrGQ3d6xVByfJve9BTKpcQyWwAA==",
+    "alt": "Arogyalink screen to book OPD hospital appointments and generate a queue token."
+  },
+  "dev-arogyalink-doctor_dashboard": {
+    "id": "dev-arogyalink-doctor_dashboard",
+    "project": "arogyalink",
+    "src": "/dev/arogyalink/doctor_dashboard-1080w.webp",
+    "srcset": "/dev/arogyalink/doctor_dashboard-480w.webp 480w, /dev/arogyalink/doctor_dashboard-960w.webp 960w, /dev/arogyalink/doctor_dashboard-1080w.webp 1080w",
+    "widthMap": {
+      "480": "/dev/arogyalink/doctor_dashboard-480w.webp",
+      "960": "/dev/arogyalink/doctor_dashboard-960w.webp",
+      "1080": "/dev/arogyalink/doctor_dashboard-1080w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 2123,
+    "aspectRatio": 0.5087,
+    "dominantColor": "#c8d8e8",
+    "placeholder": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADwBQCdASoYAC8APy18uFOup6WitVgMAdAliWMAwNwWHiQJSYeu+byAfyND0cK1imPJpEdxvBamAAD+tI4GgSSuSmgeX++B2u+8yyRfckizkNml0/6H/gH9RscfZrh22gc9/4iiZhO8+hroeN6II+zv5zRVxg8XIGFLlB89144H/HeZbKrW53f9nxZgE5MUnv3OYPDL8zcsT9Wc/JjPZj1E5PeS73MFAAAAAA==",
+    "alt": "Arogyalink doctor dashboard for managing OPD slots, prescriptions, and billing."
+  },
+  "dev-arogyalink-hospital_admin_dashboard": {
+    "id": "dev-arogyalink-hospital_admin_dashboard",
+    "project": "arogyalink",
+    "src": "/dev/arogyalink/hospital_admin_dashboard-1080w.webp",
+    "srcset": "/dev/arogyalink/hospital_admin_dashboard-480w.webp 480w, /dev/arogyalink/hospital_admin_dashboard-960w.webp 960w, /dev/arogyalink/hospital_admin_dashboard-1080w.webp 1080w",
+    "widthMap": {
+      "480": "/dev/arogyalink/hospital_admin_dashboard-480w.webp",
+      "960": "/dev/arogyalink/hospital_admin_dashboard-960w.webp",
+      "1080": "/dev/arogyalink/hospital_admin_dashboard-1080w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 2117,
+    "aspectRatio": 0.5102,
+    "dominantColor": "#b8d8f8",
+    "placeholder": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACQBQCdASoYAC8APzmIulUvKSWjKqwB4CcJYgC7IPmByP1uUphj3xN4gqgEwy+yw9TPLdc9mAD+r27/f53nBrUpub3ZcBj7r+uuOo361baS4gXaigT9/ZCVsZb0t8y4H0v5wgWd6OVQt3+lzeec6qXh9uP7QkbUMsFEATtTUU2t26YlANgVYTw2ynkaroOMba8xq7sD8X56odIqHnPNrl6HU1+uhHxfY6dpZj+PF3B32Tg43wAoZC0IYNJwAAAA",
+    "alt": "Arogyalink hospital administrator dashboard showing ward beds, doctors, and appointments."
+  },
+  "dev-arogyalink-map_view": {
+    "id": "dev-arogyalink-map_view",
+    "project": "arogyalink",
+    "src": "/dev/arogyalink/map_view-1078w.webp",
+    "srcset": "/dev/arogyalink/map_view-480w.webp 480w, /dev/arogyalink/map_view-960w.webp 960w, /dev/arogyalink/map_view-1078w.webp 1078w",
+    "widthMap": {
+      "480": "/dev/arogyalink/map_view-480w.webp",
+      "960": "/dev/arogyalink/map_view-960w.webp",
+      "1078": "/dev/arogyalink/map_view-1078w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1078
+    ],
+    "width": 1078,
+    "height": 2251,
+    "aspectRatio": 0.4789,
+    "dominantColor": "#f8f8f8",
+    "placeholder": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACwBQCdASoYADIAPzGAt1OuqCWit/VYAdAmCWJocFsDhpAxWmRmxdzvgzm/rPGURg75YlSZO0AA/udAibW9yTgIeYX5OmDqaLuOV0KnlpDFsQlFlmJ5IGj6O5qHm8wTEn/agdAkmt8C6Pp6LmBKSAGXpokoq3w23L/idqug/tTRhZocke8SKxIN1MC9GLeEJpwWiO06dkJa/nmi/q+Wzfzxq1ZOfzHR6eQU0dyRJaxLqiRF1p+TgAAA",
+    "alt": "Arogyalink Google Maps screen locating registered hospitals nearby."
+  },
+  "dev-arogyalink-patient_dashboard": {
+    "id": "dev-arogyalink-patient_dashboard",
+    "project": "arogyalink",
+    "src": "/dev/arogyalink/patient_dashboard-1080w.webp",
+    "srcset": "/dev/arogyalink/patient_dashboard-480w.webp 480w, /dev/arogyalink/patient_dashboard-960w.webp 960w, /dev/arogyalink/patient_dashboard-1080w.webp 1080w",
+    "widthMap": {
+      "480": "/dev/arogyalink/patient_dashboard-480w.webp",
+      "960": "/dev/arogyalink/patient_dashboard-960w.webp",
+      "1080": "/dev/arogyalink/patient_dashboard-1080w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 2117,
+    "aspectRatio": 0.5102,
+    "dominantColor": "#f8f8d8",
+    "placeholder": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAAAwBgCdASoYAC8APzmOvFYvKiYjqqoB4CcJQBjPh1e2GdW+9aDtTzBjS8xgldjyV1DmB0e11HlcihfEAP6z/wZiQ3InNRxXwRSvD8a67Frw36i3dqurvLQevSG8bjErtmv+DDSggRvTHmE4crseEBhB3TCvjncswx/7HTvogtzic+iE+8Vy8E+oQIVnDyU1THBUJqZ1SmjuDAnzb8gn+9mpaMUBXqbxjT6Zprj7+tmp6H6nGIjY0dNttzbUvOLiNG2UYl0989GFX/QvVg74T4/KECaogg8owQo/aAAA",
+    "alt": "Arogyalink patient dashboard showing appointments and health records navigation."
+  },
+  "dev-arogyalink-pay_bills": {
+    "id": "dev-arogyalink-pay_bills",
+    "project": "arogyalink",
+    "src": "/dev/arogyalink/pay_bills-1080w.webp",
+    "srcset": "/dev/arogyalink/pay_bills-480w.webp 480w, /dev/arogyalink/pay_bills-960w.webp 960w, /dev/arogyalink/pay_bills-1080w.webp 1080w",
+    "widthMap": {
+      "480": "/dev/arogyalink/pay_bills-480w.webp",
+      "960": "/dev/arogyalink/pay_bills-960w.webp",
+      "1080": "/dev/arogyalink/pay_bills-1080w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 2216,
+    "aspectRatio": 0.4874,
+    "dominantColor": "#f8f8f8",
+    "placeholder": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQBACdASoYADEAPzmSvlevKiYjqBgMAeAnCWcA0YAFoPV6RyJjglyXEjv+O3TrAAD+FKtIyIbmc3LNFVeOx7tcv4hhmPE9zLnHMHHgESfjEjOcJ9TrYQhHptUks0LcCEdUGVsLxhu3Y5HsAAAAAA==",
+    "alt": "Arogyalink digital bill payment screen after doctor consultation."
+  },
+  "dev-arogyalink-splash_screen": {
+    "id": "dev-arogyalink-splash_screen",
+    "project": "arogyalink",
+    "src": "/dev/arogyalink/splash_screen-1080w.webp",
+    "srcset": "/dev/arogyalink/splash_screen-480w.webp 480w, /dev/arogyalink/splash_screen-960w.webp 960w, /dev/arogyalink/splash_screen-1080w.webp 1080w",
+    "widthMap": {
+      "480": "/dev/arogyalink/splash_screen-480w.webp",
+      "960": "/dev/arogyalink/splash_screen-960w.webp",
+      "1080": "/dev/arogyalink/splash_screen-1080w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 2112,
+    "aspectRatio": 0.5114,
+    "dominantColor": "#98b8e8",
+    "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoYAC8APzmMuFWvKaUjKqwB4CcJYwDDrB7DibDF2ymwTqwgAP7pu7tV/fUytNwTCtQzcP7PCEVgJTCJ6uij7u6yXlnDKSHITMC6AAAA",
+    "alt": "Arogyalink Flutter app splash screen."
+  },
+  "dev-arogyalink-view_appointment": {
+    "id": "dev-arogyalink-view_appointment",
+    "project": "arogyalink",
+    "src": "/dev/arogyalink/view_appointment-1080w.webp",
+    "srcset": "/dev/arogyalink/view_appointment-480w.webp 480w, /dev/arogyalink/view_appointment-960w.webp 960w, /dev/arogyalink/view_appointment-1080w.webp 1080w",
+    "widthMap": {
+      "480": "/dev/arogyalink/view_appointment-480w.webp",
+      "960": "/dev/arogyalink/view_appointment-960w.webp",
+      "1080": "/dev/arogyalink/view_appointment-1080w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 2229,
+    "aspectRatio": 0.4845,
+    "dominantColor": "#f8f8f8",
+    "placeholder": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoYADEAPzmWuVgvKyUjqBgNUeAnCWNoex+gAD8I5xXakjuXh0AAtoOOCeNqPRI+P3tf+Trf0K1z/Eeqy0RdlSu9gAvsAEe3dmh5gOgPmbb5Yceyu3X95crxB2tqbY45CWdI3gY/bGMw3G6YQTHoz3rDgiAeiOKjhVY4AA==",
+    "alt": "Arogyalink patient screen showing upcoming and completed appointment details."
+  },
+  "dev-astra-ai-screenshot-246": {
+    "id": "dev-astra-ai-screenshot-246",
+    "project": "astra-ai",
+    "src": "/dev/astra-ai/screenshot-246-1920w.webp",
+    "srcset": "/dev/astra-ai/screenshot-246-480w.webp 480w, /dev/astra-ai/screenshot-246-960w.webp 960w, /dev/astra-ai/screenshot-246-1600w.webp 1600w, /dev/astra-ai/screenshot-246-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/astra-ai/screenshot-246-480w.webp",
+      "960": "/dev/astra-ai/screenshot-246-960w.webp",
+      "1600": "/dev/astra-ai/screenshot-246-1600w.webp",
+      "1920": "/dev/astra-ai/screenshot-246-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAwAwCdASoYAA4APzmGuVOvKSWisAgB4CcJZwDKAC0Ho7gAAP7uDqWXBhAzl/9Aod50fbgG79lCgAAA",
+    "alt": "Astra AI split-screen authentication and guest developer sandbox entry view."
+  },
+  "dev-astra-ai-screenshot-247": {
+    "id": "dev-astra-ai-screenshot-247",
+    "project": "astra-ai",
+    "src": "/dev/astra-ai/screenshot-247-1920w.webp",
+    "srcset": "/dev/astra-ai/screenshot-247-480w.webp 480w, /dev/astra-ai/screenshot-247-960w.webp 960w, /dev/astra-ai/screenshot-247-1600w.webp 1600w, /dev/astra-ai/screenshot-247-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/astra-ai/screenshot-247-480w.webp",
+      "960": "/dev/astra-ai/screenshot-247-960w.webp",
+      "1600": "/dev/astra-ai/screenshot-247-1600w.webp",
+      "1920": "/dev/astra-ai/screenshot-247-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAABQAwCdASoYAA4APzmGuVOvKSWisAgB4CcJaQAAetChFNhKgAD+7dT4QRKDf1KPn5xcwjdgDKj9AAAA",
+    "alt": "Astra AI Google OAuth 2.0 sign-in screen."
+  },
+  "dev-astra-ai-screenshot-248": {
+    "id": "dev-astra-ai-screenshot-248",
+    "project": "astra-ai",
+    "src": "/dev/astra-ai/screenshot-248-1920w.webp",
+    "srcset": "/dev/astra-ai/screenshot-248-480w.webp 480w, /dev/astra-ai/screenshot-248-960w.webp 960w, /dev/astra-ai/screenshot-248-1600w.webp 1600w, /dev/astra-ai/screenshot-248-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/astra-ai/screenshot-248-480w.webp",
+      "960": "/dev/astra-ai/screenshot-248-960w.webp",
+      "1600": "/dev/astra-ai/screenshot-248-1600w.webp",
+      "1920": "/dev/astra-ai/screenshot-248-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAwCdASoYAA4APzmGulOvKKWisAgB4CcJZwAAidoHRgAA/u5JlcM0iD1Ew2WlU3YeQAAA",
+    "alt": "Astra AI 1-on-1 developer assistant workspace with voice controls and markdown output."
+  },
+  "dev-astra-ai-screenshot-249": {
+    "id": "dev-astra-ai-screenshot-249",
+    "project": "astra-ai",
+    "src": "/dev/astra-ai/screenshot-249-1920w.webp",
+    "srcset": "/dev/astra-ai/screenshot-249-480w.webp 480w, /dev/astra-ai/screenshot-249-960w.webp 960w, /dev/astra-ai/screenshot-249-1600w.webp 1600w, /dev/astra-ai/screenshot-249-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/astra-ai/screenshot-249-480w.webp",
+      "960": "/dev/astra-ai/screenshot-249-960w.webp",
+      "1600": "/dev/astra-ai/screenshot-249-1600w.webp",
+      "1920": "/dev/astra-ai/screenshot-249-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAwCdASoYAA4APzmGuVOvKSWisAgB4CcJZwAAidoRoQAA/u5IDBWUDVWq8wQ7PbrcAA==",
+    "alt": "Astra AI collaborative topic channel room showing live presence and @ai bot response."
+  },
+  "dev-astra-ai-screenshot-250": {
+    "id": "dev-astra-ai-screenshot-250",
+    "project": "astra-ai",
+    "src": "/dev/astra-ai/screenshot-250-1920w.webp",
+    "srcset": "/dev/astra-ai/screenshot-250-480w.webp 480w, /dev/astra-ai/screenshot-250-960w.webp 960w, /dev/astra-ai/screenshot-250-1600w.webp 1600w, /dev/astra-ai/screenshot-250-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/astra-ai/screenshot-250-480w.webp",
+      "960": "/dev/astra-ai/screenshot-250-960w.webp",
+      "1600": "/dev/astra-ai/screenshot-250-1600w.webp",
+      "1920": "/dev/astra-ai/screenshot-250-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#181828",
+    "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoYAA4APzmEuVOvKKWisAgB4CcJZQC7AC0HrAXD68gA/u2WG0mbaFPlEwszl+3imsfHi0A4EpeychG8MegAAA==",
+    "alt": "Astra AI community prompt marketplace with search and forkable developer prompts."
+  },
+  "dev-astra-ai-screenshot-251": {
+    "id": "dev-astra-ai-screenshot-251",
+    "project": "astra-ai",
+    "src": "/dev/astra-ai/screenshot-251-1920w.webp",
+    "srcset": "/dev/astra-ai/screenshot-251-480w.webp 480w, /dev/astra-ai/screenshot-251-960w.webp 960w, /dev/astra-ai/screenshot-251-1600w.webp 1600w, /dev/astra-ai/screenshot-251-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/astra-ai/screenshot-251-480w.webp",
+      "960": "/dev/astra-ai/screenshot-251-960w.webp",
+      "1600": "/dev/astra-ai/screenshot-251-1600w.webp",
+      "1920": "/dev/astra-ai/screenshot-251-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAABQAwCdASoYAA4APzmEuVOvKKWisAgB4CcJZwDImDKL/OigAAD+7oARD6K3eUuBSCm8XYKXkQQAAA==",
+    "alt": "Astra AI contextual memory cards vault storing stack and developer preferences."
+  },
+  "dev-astra-ai-screenshot-252": {
+    "id": "dev-astra-ai-screenshot-252",
+    "project": "astra-ai",
+    "src": "/dev/astra-ai/screenshot-252-1920w.webp",
+    "srcset": "/dev/astra-ai/screenshot-252-480w.webp 480w, /dev/astra-ai/screenshot-252-960w.webp 960w, /dev/astra-ai/screenshot-252-1600w.webp 1600w, /dev/astra-ai/screenshot-252-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/astra-ai/screenshot-252-480w.webp",
+      "960": "/dev/astra-ai/screenshot-252-960w.webp",
+      "1600": "/dev/astra-ai/screenshot-252-1600w.webp",
+      "1920": "/dev/astra-ai/screenshot-252-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080818",
+    "placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAwCdASoYAA4APzmEulOvKKWisAgB4CcJYwAAW+kWQZ3cKga3gAD+4xRonMhwBBiTzUKEyLUe2Z7/9CnNH9fynYyqNboAAAA=",
+    "alt": "Astra AI in-browser sandboxed code playground with console output and AI code audit."
+  },
+  "dev-astra-ai-screenshot-253": {
+    "id": "dev-astra-ai-screenshot-253",
+    "project": "astra-ai",
+    "src": "/dev/astra-ai/screenshot-253-1920w.webp",
+    "srcset": "/dev/astra-ai/screenshot-253-480w.webp 480w, /dev/astra-ai/screenshot-253-960w.webp 960w, /dev/astra-ai/screenshot-253-1600w.webp 1600w, /dev/astra-ai/screenshot-253-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/astra-ai/screenshot-253-480w.webp",
+      "960": "/dev/astra-ai/screenshot-253-960w.webp",
+      "1600": "/dev/astra-ai/screenshot-253-1600w.webp",
+      "1920": "/dev/astra-ai/screenshot-253-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAwAwCdASoYAA4APzmGulQvKSWjMAgB4CcJZwDLLC0JvcAAAP7ugA/GWMWCZVrpsxAiU1P9C/EgAA==",
+    "alt": "Astra AI personalized learning roadmap view with structured 5-phase milestones."
+  },
+  "dev-astra-ai-screenshot-254": {
+    "id": "dev-astra-ai-screenshot-254",
+    "project": "astra-ai",
+    "src": "/dev/astra-ai/screenshot-254-1920w.webp",
+    "srcset": "/dev/astra-ai/screenshot-254-480w.webp 480w, /dev/astra-ai/screenshot-254-960w.webp 960w, /dev/astra-ai/screenshot-254-1600w.webp 1600w, /dev/astra-ai/screenshot-254-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/astra-ai/screenshot-254-480w.webp",
+      "960": "/dev/astra-ai/screenshot-254-960w.webp",
+      "1600": "/dev/astra-ai/screenshot-254-1600w.webp",
+      "1920": "/dev/astra-ai/screenshot-254-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080818",
+    "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAgCdASoYAA4APzmGuVQvKSWjMAgB4CcJZwAAidoACAD+7k9gVrKFIwNqsfwv4bKgAA==",
+    "alt": "Astra AI channel coding challenges list with starter templates and timers."
+  },
+  "dev-astra-ai-screenshot-255": {
+    "id": "dev-astra-ai-screenshot-255",
+    "project": "astra-ai",
+    "src": "/dev/astra-ai/screenshot-255-1920w.webp",
+    "srcset": "/dev/astra-ai/screenshot-255-480w.webp 480w, /dev/astra-ai/screenshot-255-960w.webp 960w, /dev/astra-ai/screenshot-255-1600w.webp 1600w, /dev/astra-ai/screenshot-255-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/astra-ai/screenshot-255-480w.webp",
+      "960": "/dev/astra-ai/screenshot-255-960w.webp",
+      "1600": "/dev/astra-ai/screenshot-255-1600w.webp",
+      "1920": "/dev/astra-ai/screenshot-255-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080818",
+    "placeholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAwAwCdASoYAA4APzmGuVQvKSWjMAgB4CcJZwAAidpsMiMAAP7uT2BWssZVI33TlqLBpKtQAAA=",
+    "alt": "Astra AI automated code evaluation scorecard showing pass/fail feedback."
+  },
+  "dev-phishguard-ai-aiverdict": {
+    "id": "dev-phishguard-ai-aiverdict",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/aiverdict-1920w.webp",
+    "srcset": "/dev/phishguard-ai/aiverdict-480w.webp 480w, /dev/phishguard-ai/aiverdict-960w.webp 960w, /dev/phishguard-ai/aiverdict-1600w.webp 1600w, /dev/phishguard-ai/aiverdict-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/aiverdict-480w.webp",
+      "960": "/dev/phishguard-ai/aiverdict-960w.webp",
+      "1600": "/dev/phishguard-ai/aiverdict-1600w.webp",
+      "1920": "/dev/phishguard-ai/aiverdict-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAgCdASoYAA4APzmEuVOvKKWisAgB4CcJaQAAeyAA/u55V7dgfRwRE1VV9aDgAAA=",
+    "alt": "PhishGuard AI Groq verdict panel explaining detected email indicators in plain English."
+  },
+  "dev-phishguard-ai-attachmentsreport": {
+    "id": "dev-phishguard-ai-attachmentsreport",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/attachmentsreport-1920w.webp",
+    "srcset": "/dev/phishguard-ai/attachmentsreport-480w.webp 480w, /dev/phishguard-ai/attachmentsreport-960w.webp 960w, /dev/phishguard-ai/attachmentsreport-1600w.webp 1600w, /dev/phishguard-ai/attachmentsreport-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/attachmentsreport-480w.webp",
+      "960": "/dev/phishguard-ai/attachmentsreport-960w.webp",
+      "1600": "/dev/phishguard-ai/attachmentsreport-1600w.webp",
+      "1920": "/dev/phishguard-ai/attachmentsreport-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAwAwCdASoYAA4APzmGuVOvKSWisAgB4CcJZQAAetHmxgAAAP7uextFVah4WPnY262WUquuuJ4aQAAA",
+    "alt": "PhishGuard AI email attachment metadata and SHA-256 hash safety report."
+  },
+  "dev-phishguard-ai-cyberthemedashboard": {
+    "id": "dev-phishguard-ai-cyberthemedashboard",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/cyberthemedashboard-1920w.webp",
+    "srcset": "/dev/phishguard-ai/cyberthemedashboard-480w.webp 480w, /dev/phishguard-ai/cyberthemedashboard-960w.webp 960w, /dev/phishguard-ai/cyberthemedashboard-1600w.webp 1600w, /dev/phishguard-ai/cyberthemedashboard-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/cyberthemedashboard-480w.webp",
+      "960": "/dev/phishguard-ai/cyberthemedashboard-960w.webp",
+      "1600": "/dev/phishguard-ai/cyberthemedashboard-1600w.webp",
+      "1920": "/dev/phishguard-ai/cyberthemedashboard-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAgCdASoYAA4APzmGulQvKSWjMAgB4CcJZQAAetCIAAD+7nVT+Ji9Gk6EWRjCiokgAA==",
+    "alt": "PhishGuard AI Cyberpunk HUD dashboard theme with dark panels and grid styling."
+  },
+  "dev-phishguard-ai-darkthemedashboard": {
+    "id": "dev-phishguard-ai-darkthemedashboard",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/darkthemedashboard-1920w.webp",
+    "srcset": "/dev/phishguard-ai/darkthemedashboard-480w.webp 480w, /dev/phishguard-ai/darkthemedashboard-960w.webp 960w, /dev/phishguard-ai/darkthemedashboard-1600w.webp 1600w, /dev/phishguard-ai/darkthemedashboard-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/darkthemedashboard-480w.webp",
+      "960": "/dev/phishguard-ai/darkthemedashboard-960w.webp",
+      "1600": "/dev/phishguard-ai/darkthemedashboard-1600w.webp",
+      "1920": "/dev/phishguard-ai/darkthemedashboard-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#181828",
+    "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAwCdASoYAA4APzmGuVOvKSWisAgB4CcJZQCzgC0HagAA/u2Se8WOgbhpFdY2rWdoRQAA",
+    "alt": "PhishGuard AI investigation dashboard in Dark Theme for low-glare email inspection."
+  },
+  "dev-phishguard-ai-headersreport": {
+    "id": "dev-phishguard-ai-headersreport",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/headersreport-1920w.webp",
+    "srcset": "/dev/phishguard-ai/headersreport-480w.webp 480w, /dev/phishguard-ai/headersreport-960w.webp 960w, /dev/phishguard-ai/headersreport-1600w.webp 1600w, /dev/phishguard-ai/headersreport-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/headersreport-480w.webp",
+      "960": "/dev/phishguard-ai/headersreport-960w.webp",
+      "1600": "/dev/phishguard-ai/headersreport-1600w.webp",
+      "1920": "/dev/phishguard-ai/headersreport-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAABQAwCdASoYAA4APzmGulQvKSWjMAgB4CcJZQAAW+sgR8ykAAD+6LsPAPlciWF4I5gVWW2doYAAAA==",
+    "alt": "PhishGuard AI SPF, DKIM, and DMARC sender header authentication analysis report."
+  },
+  "dev-phishguard-ai-iocsreport": {
+    "id": "dev-phishguard-ai-iocsreport",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/iocsreport-1920w.webp",
+    "srcset": "/dev/phishguard-ai/iocsreport-480w.webp 480w, /dev/phishguard-ai/iocsreport-960w.webp 960w, /dev/phishguard-ai/iocsreport-1600w.webp 1600w, /dev/phishguard-ai/iocsreport-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/iocsreport-480w.webp",
+      "960": "/dev/phishguard-ai/iocsreport-960w.webp",
+      "1600": "/dev/phishguard-ai/iocsreport-1600w.webp",
+      "1920": "/dev/phishguard-ai/iocsreport-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAABwAwCdASoYAA4APzmGuVOvKSWisAgB4CcJZQAAW+nyDd2+4AAA/ui4oymJ7RbH1ty/IfQAxWUVEkAA",
+    "alt": "PhishGuard AI IOC extraction view listing domains, IP addresses, and hashes."
+  },
+  "dev-phishguard-ai-iocsreportv2": {
+    "id": "dev-phishguard-ai-iocsreportv2",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/iocsreportv2-1918w.webp",
+    "srcset": "/dev/phishguard-ai/iocsreportv2-480w.webp 480w, /dev/phishguard-ai/iocsreportv2-960w.webp 960w, /dev/phishguard-ai/iocsreportv2-1600w.webp 1600w, /dev/phishguard-ai/iocsreportv2-1918w.webp 1918w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/iocsreportv2-480w.webp",
+      "960": "/dev/phishguard-ai/iocsreportv2-960w.webp",
+      "1600": "/dev/phishguard-ai/iocsreportv2-1600w.webp",
+      "1918": "/dev/phishguard-ai/iocsreportv2-1918w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1918
+    ],
+    "width": 1918,
+    "height": 1078,
+    "aspectRatio": 1.7792,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAAAQAwCdASoXAA0APzmEuVOvKKWisAgB4CcJaQAAetET4gAA/u58IgnrKDvhnSOAAAA=",
+    "alt": "PhishGuard AI IOC report with live VirusTotal, AbuseIPDB, URLhaus, and OTX verdict badges."
+  },
+  "dev-phishguard-ai-lightthemedashboard": {
+    "id": "dev-phishguard-ai-lightthemedashboard",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/lightthemedashboard-1920w.webp",
+    "srcset": "/dev/phishguard-ai/lightthemedashboard-480w.webp 480w, /dev/phishguard-ai/lightthemedashboard-960w.webp 960w, /dev/phishguard-ai/lightthemedashboard-1600w.webp 1600w, /dev/phishguard-ai/lightthemedashboard-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/lightthemedashboard-480w.webp",
+      "960": "/dev/phishguard-ai/lightthemedashboard-960w.webp",
+      "1600": "/dev/phishguard-ai/lightthemedashboard-1600w.webp",
+      "1920": "/dev/phishguard-ai/lightthemedashboard-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#f8f8f8",
+    "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAgCdASoYAA4APzmEuVOvKKWisAgB4CcJaQAAeyAA/u665GhJozvDLAs/uHYAQAA=",
+    "alt": "PhishGuard AI investigation dashboard in Light Theme showing risk stats and recent scans."
+  },
+  "dev-phishguard-ai-mitreattachreport": {
+    "id": "dev-phishguard-ai-mitreattachreport",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/mitreattachreport-1918w.webp",
+    "srcset": "/dev/phishguard-ai/mitreattachreport-480w.webp 480w, /dev/phishguard-ai/mitreattachreport-960w.webp 960w, /dev/phishguard-ai/mitreattachreport-1600w.webp 1600w, /dev/phishguard-ai/mitreattachreport-1918w.webp 1918w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/mitreattachreport-480w.webp",
+      "960": "/dev/phishguard-ai/mitreattachreport-960w.webp",
+      "1600": "/dev/phishguard-ai/mitreattachreport-1600w.webp",
+      "1918": "/dev/phishguard-ai/mitreattachreport-1918w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1918
+    ],
+    "width": 1918,
+    "height": 1078,
+    "aspectRatio": 1.7792,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAAAQAwCdASoXAA0APzmGuVOvKSWisAgB4CcJaQAAW+i4uwAA/unRL/2UWCcpjFew4AA=",
+    "alt": "PhishGuard AI MITRE ATT&CK technique mapping table linking findings to framework IDs."
+  },
+  "dev-phishguard-ai-overallemailscan": {
+    "id": "dev-phishguard-ai-overallemailscan",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/overallemailscan-1920w.webp",
+    "srcset": "/dev/phishguard-ai/overallemailscan-480w.webp 480w, /dev/phishguard-ai/overallemailscan-960w.webp 960w, /dev/phishguard-ai/overallemailscan-1600w.webp 1600w, /dev/phishguard-ai/overallemailscan-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/overallemailscan-480w.webp",
+      "960": "/dev/phishguard-ai/overallemailscan-960w.webp",
+      "1600": "/dev/phishguard-ai/overallemailscan-1600w.webp",
+      "1920": "/dev/phishguard-ai/overallemailscan-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAgCdASoYAA4APzmEuVOvKKWisAgB4CcJZQAAetCIAAD+7qw7+wAdBHc8DiURTlV5LYq3+HEAAA==",
+    "alt": "PhishGuard AI risk score overview showing weighted 0 to 100 risk gauge and scan counts."
+  },
+  "dev-phishguard-ai-urlsreport": {
+    "id": "dev-phishguard-ai-urlsreport",
+    "project": "phishguard-ai",
+    "src": "/dev/phishguard-ai/urlsreport-1920w.webp",
+    "srcset": "/dev/phishguard-ai/urlsreport-480w.webp 480w, /dev/phishguard-ai/urlsreport-960w.webp 960w, /dev/phishguard-ai/urlsreport-1600w.webp 1600w, /dev/phishguard-ai/urlsreport-1920w.webp 1920w",
+    "widthMap": {
+      "480": "/dev/phishguard-ai/urlsreport-480w.webp",
+      "960": "/dev/phishguard-ai/urlsreport-960w.webp",
+      "1600": "/dev/phishguard-ai/urlsreport-1600w.webp",
+      "1920": "/dev/phishguard-ai/urlsreport-1920w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080,
+    "aspectRatio": 1.7778,
+    "dominantColor": "#080808",
+    "placeholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAgCdASoYAA4APzmGuVQvKSWjMAgB4CcJZQAAetCIAAD+7qw7+wAdBHc8A7FHUAGMKKiSAAA=",
+    "alt": "PhishGuard AI URL risk analysis table listing extracted links and risk flags."
+  },
+  "dev-website-scanner-img1": {
+    "id": "dev-website-scanner-img1",
+    "project": "website-scanner",
+    "src": "/dev/website-scanner/img1-1893w.webp",
+    "srcset": "/dev/website-scanner/img1-480w.webp 480w, /dev/website-scanner/img1-960w.webp 960w, /dev/website-scanner/img1-1600w.webp 1600w, /dev/website-scanner/img1-1893w.webp 1893w",
+    "widthMap": {
+      "480": "/dev/website-scanner/img1-480w.webp",
+      "960": "/dev/website-scanner/img1-960w.webp",
+      "1600": "/dev/website-scanner/img1-1600w.webp",
+      "1893": "/dev/website-scanner/img1-1893w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1893
+    ],
+    "width": 1893,
+    "height": 883,
+    "aspectRatio": 2.1438,
+    "dominantColor": "#081828",
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAABQAwCdASoYAAsAPzmGuVOvKSWisAgB4CcJZQC7MoAEZwtAAAD+7VOHvH1uTRmOXuXYZo050A9YasAA",
+    "alt": "Website Scanner home screen with URL input bar and recent scan score badges."
+  },
+  "dev-website-scanner-img2": {
+    "id": "dev-website-scanner-img2",
+    "project": "website-scanner",
+    "src": "/dev/website-scanner/img2-1896w.webp",
+    "srcset": "/dev/website-scanner/img2-480w.webp 480w, /dev/website-scanner/img2-960w.webp 960w, /dev/website-scanner/img2-1600w.webp 1600w, /dev/website-scanner/img2-1896w.webp 1896w",
+    "widthMap": {
+      "480": "/dev/website-scanner/img2-480w.webp",
+      "960": "/dev/website-scanner/img2-960w.webp",
+      "1600": "/dev/website-scanner/img2-1600w.webp",
+      "1896": "/dev/website-scanner/img2-1896w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1896
+    ],
+    "width": 1896,
+    "height": 879,
+    "aspectRatio": 2.157,
+    "dominantColor": "#081828",
+    "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAgCdASoYAAsAPzmGulOvKKWisAgB4CcJZQC/OC0kAAD+7VOJgtZtu3c9lwAA",
+    "alt": "Website Scanner live scan progress stream displaying stage status via Server-Sent Events."
+  },
+  "dev-website-scanner-img3": {
+    "id": "dev-website-scanner-img3",
+    "project": "website-scanner",
+    "src": "/dev/website-scanner/img3-1893w.webp",
+    "srcset": "/dev/website-scanner/img3-480w.webp 480w, /dev/website-scanner/img3-960w.webp 960w, /dev/website-scanner/img3-1600w.webp 1600w, /dev/website-scanner/img3-1893w.webp 1893w",
+    "widthMap": {
+      "480": "/dev/website-scanner/img3-480w.webp",
+      "960": "/dev/website-scanner/img3-960w.webp",
+      "1600": "/dev/website-scanner/img3-1600w.webp",
+      "1893": "/dev/website-scanner/img3-1893w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1893
+    ],
+    "width": 1893,
+    "height": 874,
+    "aspectRatio": 2.1659,
+    "dominantColor": "#181818",
+    "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAgCdASoYAAsAPzmGuVOvKSWkMAgB4CcJZQCw7C0kAAD+7aFNt6Xj6QHFlEZXse4GeIAA",
+    "alt": "Website Scanner audit report overview showing overall score gauge and category breakdowns."
+  },
+  "dev-website-scanner-img4": {
+    "id": "dev-website-scanner-img4",
+    "project": "website-scanner",
+    "src": "/dev/website-scanner/img4-1918w.webp",
+    "srcset": "/dev/website-scanner/img4-480w.webp 480w, /dev/website-scanner/img4-960w.webp 960w, /dev/website-scanner/img4-1600w.webp 1600w, /dev/website-scanner/img4-1918w.webp 1918w",
+    "widthMap": {
+      "480": "/dev/website-scanner/img4-480w.webp",
+      "960": "/dev/website-scanner/img4-960w.webp",
+      "1600": "/dev/website-scanner/img4-1600w.webp",
+      "1918": "/dev/website-scanner/img4-1918w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1918
+    ],
+    "width": 1918,
+    "height": 876,
+    "aspectRatio": 2.1895,
+    "dominantColor": "#181818",
+    "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAwCdASoYAAsAPzmGuVOvKSWisAgB4CcJYwDCgCHgAabo5NhFsfgAAP7itwACTsVTQ+WXEP0zxfuyDEEVamEGNrCkAAAA",
+    "alt": "Website Scanner SEO, performance, and security comparison bar and donut charts."
+  },
+  "dev-website-scanner-img5": {
+    "id": "dev-website-scanner-img5",
+    "project": "website-scanner",
+    "src": "/dev/website-scanner/img5-1890w.webp",
+    "srcset": "/dev/website-scanner/img5-480w.webp 480w, /dev/website-scanner/img5-960w.webp 960w, /dev/website-scanner/img5-1600w.webp 1600w, /dev/website-scanner/img5-1890w.webp 1890w",
+    "widthMap": {
+      "480": "/dev/website-scanner/img5-480w.webp",
+      "960": "/dev/website-scanner/img5-960w.webp",
+      "1600": "/dev/website-scanner/img5-1600w.webp",
+      "1890": "/dev/website-scanner/img5-1890w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1890
+    ],
+    "width": 1890,
+    "height": 877,
+    "aspectRatio": 2.1551,
+    "dominantColor": "#181818",
+    "placeholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAgCdASoYAAsAPzmGulOvKKWisAgB4CcJZQCw7C0kAAD+7csHXnA3MyAAAA==",
+    "alt": "Website Scanner SEO breakdown showing title, metadata, headings, and detected issues."
+  },
+  "dev-website-scanner-img6": {
+    "id": "dev-website-scanner-img6",
+    "project": "website-scanner",
+    "src": "/dev/website-scanner/img6-1893w.webp",
+    "srcset": "/dev/website-scanner/img6-480w.webp 480w, /dev/website-scanner/img6-960w.webp 960w, /dev/website-scanner/img6-1600w.webp 1600w, /dev/website-scanner/img6-1893w.webp 1893w",
+    "widthMap": {
+      "480": "/dev/website-scanner/img6-480w.webp",
+      "960": "/dev/website-scanner/img6-960w.webp",
+      "1600": "/dev/website-scanner/img6-1600w.webp",
+      "1893": "/dev/website-scanner/img6-1893w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1893
+    ],
+    "width": 1893,
+    "height": 873,
+    "aspectRatio": 2.1684,
+    "dominantColor": "#181818",
+    "placeholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAgCdASoYAAsAPzmGuVOvKSWisAgB4CcJZQCw7C0kAAD+7csHXnA3liAAAA==",
+    "alt": "Website Scanner performance cards displaying Core Web Vitals (FCP, LCP, TBT, CLS, Speed Index)."
+  },
+  "dev-website-scanner-img7": {
+    "id": "dev-website-scanner-img7",
+    "project": "website-scanner",
+    "src": "/dev/website-scanner/img7-1893w.webp",
+    "srcset": "/dev/website-scanner/img7-480w.webp 480w, /dev/website-scanner/img7-960w.webp 960w, /dev/website-scanner/img7-1600w.webp 1600w, /dev/website-scanner/img7-1893w.webp 1893w",
+    "widthMap": {
+      "480": "/dev/website-scanner/img7-480w.webp",
+      "960": "/dev/website-scanner/img7-960w.webp",
+      "1600": "/dev/website-scanner/img7-1600w.webp",
+      "1893": "/dev/website-scanner/img7-1893w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1893
+    ],
+    "width": 1893,
+    "height": 877,
+    "aspectRatio": 2.1585,
+    "dominantColor": "#181818",
+    "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAgCdASoYAAsAPzmGulOvKKWisAgB4CcJZQCw7C0kAAD+7Z0WwtmEm7DkswAA",
+    "alt": "Website Scanner HTTP security headers inspection checklist with pass and fail badges."
+  },
+  "dev-website-scanner-img8": {
+    "id": "dev-website-scanner-img8",
+    "project": "website-scanner",
+    "src": "/dev/website-scanner/img8-1894w.webp",
+    "srcset": "/dev/website-scanner/img8-480w.webp 480w, /dev/website-scanner/img8-960w.webp 960w, /dev/website-scanner/img8-1600w.webp 1600w, /dev/website-scanner/img8-1894w.webp 1894w",
+    "widthMap": {
+      "480": "/dev/website-scanner/img8-480w.webp",
+      "960": "/dev/website-scanner/img8-960w.webp",
+      "1600": "/dev/website-scanner/img8-1600w.webp",
+      "1894": "/dev/website-scanner/img8-1894w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1894
+    ],
+    "width": 1894,
+    "height": 880,
+    "aspectRatio": 2.1523,
+    "dominantColor": "#081818",
+    "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAgCdASoYAAsAPzmGuVQvKSWjMAgB4CcJZQC/ODBsAAD+7dXBYHpflpdyx4VAAAA=",
+    "alt": "Website Scanner AI recommendations panel with prioritized code fix suggestions."
+  },
+  "dev-website-scanner-img9": {
+    "id": "dev-website-scanner-img9",
+    "project": "website-scanner",
+    "src": "/dev/website-scanner/img9-1893w.webp",
+    "srcset": "/dev/website-scanner/img9-480w.webp 480w, /dev/website-scanner/img9-960w.webp 960w, /dev/website-scanner/img9-1600w.webp 1600w, /dev/website-scanner/img9-1893w.webp 1893w",
+    "widthMap": {
+      "480": "/dev/website-scanner/img9-480w.webp",
+      "960": "/dev/website-scanner/img9-960w.webp",
+      "1600": "/dev/website-scanner/img9-1600w.webp",
+      "1893": "/dev/website-scanner/img9-1893w.webp"
+    },
+    "availableWidths": [
+      480,
+      960,
+      1600,
+      1893
+    ],
+    "width": 1893,
+    "height": 885,
+    "aspectRatio": 2.139,
+    "dominantColor": "#f8f8f8",
+    "placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABwAwCdASoYAAsAPzmIuVOvKSWisAgB4CcJaQAASFmbrwvXiWAA9r22nAI2SsrExkicSEI6OuoAiDQz3DNDG2kk5b7hgxiPtJCJjHtKWrAAAA==",
+    "alt": "Website Scanner downloadable client-side PDF scan audit summary report."
+  }
+}

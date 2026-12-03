@@ -1,0 +1,23 @@
+{
+  "name": "sarvesh-dabke-portfolio-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Personal design and software portfolio for Sarvesh Dabke (Proof Sheet design showcase and Dev workspace).",
+  "author": "Sarvesh Dabke <dabkesarvesh@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sarveshdabke/portfolio.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "npm --prefix app run dev",
+    "build": "npm --prefix app run build",
+    "preview": "npm --prefix app run preview",
+    "validate": "npm --prefix app run validate",
+    "lint": "npm --prefix app run lint",
+    "secret-scan": "node scripts/secret-scan.mjs"
+  }
+}

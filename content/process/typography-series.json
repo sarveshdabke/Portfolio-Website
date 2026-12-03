@@ -1,0 +1,74 @@
+{
+  "slug": "typography-series",
+  "title": "Typography Poster Series",
+  "ownerNotes": {
+    "discovery": "",
+    "strategy": "",
+    "iteration": "",
+    "execution": "",
+    "validation": "",
+    "handoff": ""
+  },
+  "stages": [
+    {
+      "key": "discovery",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Four numbered posters carry identical print colophon details: ISSUE NO. 01, VOL. III / MONSOON 2026, and PRINTED IN MUMBAI INDIA. Together they act as a focused editorial study. Rather than relying on photos, each sheet tests how type weight and ink texture create visual tension.",
+        "No external assignment brief exists inside source-assets/process/typography-series/, so intent reads directly off the printed plates. Each composition explores one distinct conflict: noise slicing through silence, diagonal movement, solid fill versus thin outline, and stepped ink opacity."
+      ]
+    },
+    {
+      "key": "strategy",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Consistent edge registration locks all four posters together before any display headline enters the canvas. Thin circular orbits sit like optical loupes across key letter joins on Plates 01 to 03. Registration crosshairs anchor both bottom corners beside a shared barcode (9772054 381015) and @kala.verse_studio credit.",
+        "Display ordering strictly tracks the printed numbers from Plate 01 (A Typographic Study) through Plate 04 (Contrast). Holding corner metadata identical allows the central letterforms to swing sharply between warm paper and dark oxblood tones without breaking series unity."
+      ],
+      "bullets": [
+        { "text": "Shared paper format remains locked at 4:5 portrait (1080x1350px) across the whole set.", "provenance": "measured" },
+        { "text": "Italic closing credit appears across the final three sheets: The essence of cinematic velocity.", "provenance": "design" }
+      ]
+    },
+    {
+      "key": "iteration",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Walking sequentially from 01 to 04 reveals a deliberate move away from raw ink distress toward controlled grid mechanics. On the opening piece, a black brush smear crashes straight over the word IS, fracturing condensed capitals. Number 02 drops splatter texture in favour of a crisp diagonal split.",
+        "The third composition pushes tension onto dyed oxblood stock, running a vertical neon red rule down the middle of NOISE / RAW / REAL alongside brush script. By contrast, Contrast drops condensed block capitals altogether to examine refined serif weights."
+      ]
+    },
+    {
+      "key": "execution",
+      "provenance": ["design", "measured"],
+      "paragraphs": [
+        "Measured restraint shapes the palette across every sheet. Warm newsprint paper (#F0EBDB, occupying 36.5% of Think Fast) backs dense charcoal ink (#1D1D1D at 16.86:1 contrast on white) and bright signal orange (#F45500). Inverting ink colours right along the diagonal seam amplifies visual motion.",
+        "Oxblood printing on Noise / Raw / Real reduces REAL to an open white hairline stroke so reading pace slows below solid NOISE and RAW blocks above it. Contrast flips onto calm bone paper, layering 100%, 80%, and 60% opacity serif weights across an oversized pale Q."
+      ],
+      "bullets": [
+        { "text": "Three fine black rings orbit the diagonal letter join behind THINK on the second sheet.", "provenance": "design" },
+        { "text": "Opposing serif specimen lines step through Regular, Bold Italic, and Black above a full A-Z display block.", "provenance": "design" }
+      ]
+    },
+    {
+      "key": "validation",
+      "provenance": ["measured", "derived"],
+      "paragraphs": [
+        "Greyscale luminance checks confirm strong tonal structure on the first three prints even with hue stripped out. High-chroma signal orange (#F45500) measures 5.52:1 contrast against black ink. Under Deuteranopia simulation, diagonal edges stay readable because luminance values differ clearly across the cut.",
+        "Downscaling to 120px and 360px flags one expected print boundary on the fourth sheet. Heavy titles like SILENCE and THINK FAST hold sharp edges at small card widths, whereas the twin italic body columns on Contrast soften into mid-grey grain texture."
+      ],
+      "bullets": [
+        { "text": "Condensed capitals on 01 through 03 appear close to Anton or Impact heavy sans, pending confirmation by Sarvesh.", "provenance": "derived" },
+        { "text": "Display serifs on Contrast appear drawn from Didone or Bodoni italic families paired with synthetic specimen filler copy.", "provenance": "derived" }
+      ]
+    },
+    {
+      "key": "handoff",
+      "provenance": ["design", "measured"],
+      "paragraphs": [
+        "Production readiness hinges on three verified inks: warm uncoated paper (#F0EBDB), deep neutral black (#1D1D1D), and bold signal orange (#F45500). Thin outline strokes on REAL need at least 0.5pt print stroke weight on A3 sheets so red ink never plugs tight corners.",
+        "Two open items remain for Sarvesh to confirm directly: exact typeface family names behind the condensed sans and italic serif cuts, plus clarification of the early @kala.verse_studio signature printed on the colophon."
+      ]
+    }
+  ]
+}

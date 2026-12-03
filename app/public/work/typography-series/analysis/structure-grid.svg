@@ -1,0 +1,43 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="540" fill="#191716"/>
+  <text x="28" y="34" font-family="monospace" font-size="14" fill="#EEE7D7">DERIVED TEMPLATE ANATOMY ACROSS PLATES 01–04</text>
+  <!-- Plate 01 -->
+  <g transform="translate(28, 56)">
+    <rect width="208" height="260" fill="none" stroke="#EEE7D7" stroke-width="1.5"/>
+    <text x="10" y="20" font-family="monospace" font-size="9" fill="#B8B0A0">ISSUE 01 / MONSOON 2026</text>
+    <rect x="14" y="34" width="180" height="56" fill="rgba(238,231,215,0.12)" stroke="#EEE7D7"/>
+    <path d="M22 152 Q98 118 176 132" stroke="#FF6B35" stroke-width="8" fill="none"/>
+    <rect x="34" y="176" width="140" height="48" fill="rgba(238,231,215,0.12)" stroke="#EEE7D7"/>
+    <text x="104" y="282" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">01 INK DISRUPTION</text>
+  </g>
+  <!-- Plate 02 -->
+  <g transform="translate(260, 56)">
+    <rect width="208" height="260" fill="none" stroke="#EEE7D7" stroke-width="1.5"/>
+    <polygon points="0,260 156,0 208,0 208,42 52,260" fill="rgba(255,79,18,0.28)" stroke="#FF4F12"/>
+    <circle cx="132" cy="84" r="34" fill="none" stroke="#EEE7D7" stroke-dasharray="3 3"/>
+    <text x="104" y="282" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">02 ~52° DIAGONAL SPLIT</text>
+  </g>
+  <!-- Plate 03 -->
+  <g transform="translate(492, 56)">
+    <rect width="208" height="260" fill="rgba(142,27,20,0.28)" stroke="#EEE7D7" stroke-width="1.5"/>
+    <line x1="104" y1="0" x2="104" y2="260" stroke="#FF4F12" stroke-width="3"/>
+    <rect x="18" y="34" width="172" height="46" fill="none" stroke="#EEE7D7"/>
+    <rect x="26" y="92" width="156" height="46" fill="none" stroke="#EEE7D7"/>
+    <rect x="26" y="152" width="156" height="46" fill="none" stroke="#EEE7D7" stroke-dasharray="4 3"/>
+    <text x="104" y="282" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">03 AXIAL SPINE + OUTLINE</text>
+  </g>
+  <!-- Plate 04 -->
+  <g transform="translate(724, 56)">
+    <rect width="208" height="260" fill="none" stroke="#EEE7D7" stroke-width="1.5"/>
+    <text x="104" y="160" text-anchor="middle" font-family="serif" font-size="140" fill="rgba(238,231,215,0.14)">Q</text>
+    <line x1="18" y1="96" x2="190" y2="96" stroke="#EEE7D7"/>
+    <rect x="108" y="175" width="38" height="52" fill="none" stroke="#B8B0A0"/>
+    <rect x="152" y="175" width="38" height="52" fill="none" stroke="#B8B0A0"/>
+    <text x="104" y="282" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">04 SPECIMEN + WATERMARK</text>
+  </g>
+  <!-- Shared Colophon Footer Spec -->
+  <rect x="28" y="382" width="904" height="122" fill="none" stroke="rgba(238,231,215,0.22)"/>
+  <text x="48" y="416" font-family="monospace" font-size="12" fill="#FF6B35">SHARED REGISTRATION SYSTEM (PLATES 01–04)</text>
+  <text x="48" y="444" font-family="monospace" font-size="11" fill="#B8B0A0">Top-left: ISSUE NO. 01 / VOL. III / MONSOON 2026 | Bottom-left: PRINTED IN MUMBAI INDIA + @kala.verse_studio + Crosshair</text>
+  <text x="48" y="468" font-family="monospace" font-size="11" fill="#B8B0A0">Bottom-right: EAN-style barcode 9772054 381015 + italicized tagline ("The essence of cinematic velocity." on 02–04)</text>
+</svg>

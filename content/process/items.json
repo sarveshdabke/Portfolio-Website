@@ -1,0 +1,450 @@
+[
+  {
+    "id": "posters-instagram-post-41",
+    "project": "posters",
+    "title": "Wavelength",
+    "subtitle": "Underground Electronic Music Festival Poster",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "#F2EDEA / #020203 / Cobalt Blue", "scaleNote": "Wave silhouette holds at 120px; pale grey credits dim rapidly." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Built for an electronic music event, Wavelength uses radio tuning imagery to convey club energy before naming artists.",
+      "strategy": "Diagonal cutting splits pale textured paper from a sharp black upper-right wedge for festival details.",
+      "iteration": "Final letters E and H switch from black ink into cobalt blue to mirror frequency shifts.",
+      "execution": "A chrome wave crosses center space beside bold billing for Lena Void, Phantom Circuit, Kilowatt, and Nox & The Static over 089.4 text.",
+      "validation": "Dark ink (#020203) hits 16.84:1 contrast on cream paper. Faint grey footer credits lose punch at thumbnail sizes.",
+      "handoff": "Production silkscreens should raise muted grey credit brightness slightly and keep registration crosshairs clear of the paper trim margin."
+    }
+  },
+  {
+    "id": "posters-instagram-post-42",
+    "project": "posters",
+    "title": "Eclipse",
+    "subtitle": "Cinematic Film Festival One-Sheet",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "Midnight Violet / Solar Amber", "scaleNote": "Crescent halo and hat figure stay recognizable at micro scales." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Designed as a Meridian Picture one-sheet film poster built around mystery and nocturnal tension.",
+      "strategy": "Symmetrical central alignment locks viewer gaze onto a glowing amber crescent beam pouring down onto a lone figure.",
+      "iteration": "Removing cluttered scene collage leaves only four spare actors: bare winter branches, distant hills, bowler hat silhouette, and solar ring.",
+      "execution": "Wide-tracked transitional serif lettering spells ECLIPSE in bone cream over twilight violet shadow and billing credits.",
+      "validation": "High value jump between dark silhouette shadow and luminous yellow halo sustains strong dramatic focus at 120px poster previews.",
+      "handoff": "Expanding fine director credit legibility for small streaming thumbnails requires heavier font weight along the bottom billing line."
+    }
+  },
+  {
+    "id": "posters-instagram-post-43",
+    "project": "posters",
+    "title": "Aura X",
+    "subtitle": "Luxury Fragrance Promotional Poster",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "Deep Amethyst / Metallic White", "scaleNote": "Glass bottle contour reads crisp; left side story copy compresses small." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Framed around an Extrait de Parfum launch labeled Aura Exclusive Edition, focusing on slow-lingering scent mood.",
+      "strategy": "An architectural grey cube plinth lifts the purple glass bottle cleanly off deep gradient violet shadows.",
+      "iteration": "Adding fine gold starburst ornaments and an outer keyline box separates bottom brand copy from sharp stone shadows.",
+      "execution": "Delicate serif lettering centers AURA X beside short poetic lines reading Light hides, presence remains across left space.",
+      "validation": "Measured brightness separates reflective lilac bottle facets nicely in greyscale, though fine left-margin prose softens on phone screens.",
+      "handoff": "Retail lightbox prints benefit from razor masking around dark perfume bottle shoulders and consistent star-rule spacing."
+    }
+  },
+  {
+    "id": "posters-instagram-post-44",
+    "project": "posters",
+    "title": "Earth Can't Breathe",
+    "subtitle": "Environmental Awareness Print",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "Deep Forest / Ember Orange", "scaleNote": "Bilateral green-vs-fire contrast persists under colour-blindness simulations." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Created as a public environmental print linking deforestation directly with human lung respiration.",
+      "strategy": "Split bilateral metaphor pairs thriving sunlit forest canopy inside the left lung with raging orange fire inside the right.",
+      "iteration": "Framing dark emerald imagery inside a solid green outer border locks visual energy cleanly toward the bright center beam.",
+      "execution": "Clean stacked display serifs read EARTH CAN'T BREATHE directly above the branching windpipe over quiet conservation footer text.",
+      "validation": "Luminance testing proves Deuteranopia viewers still separate lush foliage from charred branches due to bright flame contrast.",
+      "handoff": "Large outdoor awareness billboards should widen top aperture padding slightly around the crisp outer green frame."
+    }
+  },
+  {
+    "id": "typography-series-instagram-post-48",
+    "project": "typography-series",
+    "title": "01 · Silence is Loud",
+    "subtitle": "Typography Poster Series Plate 01",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "#F0EBDB / #1D1D1D", "scaleNote": "Block letterforms retain sharp silhouette punch down to 120px." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Opening Plate 01 marks Issue No. 01 from Monsoon 2026 under the subtitle Aesthetic & Form: A Typography Study.",
+      "strategy": "Strict three-word vertical stack fills warm cream newsprint nearly edge to edge with tall condensed capitals.",
+      "iteration": "Instead of leaving letters clean, a sweeping black ink splatter crashes diagonally across the middle word IS.",
+      "execution": "Hairline circle loupes and corner crosshairs tie unruly physical paint splashes back into technical Mumbai press discipline.",
+      "validation": "Dark black charcoal delivers >13:1 contrast against textured cream paper across every viewing width.",
+      "handoff": "Screen-print runs should separate the rough ink splatter film cleanly onto its own dense black spot plate."
+    }
+  },
+  {
+    "id": "typography-series-instagram-post-50",
+    "project": "typography-series",
+    "title": "02 · Think Fast",
+    "subtitle": "Typography Poster Series Plate 02",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "#F0EBDB / #F45500 / #1D1D1D", "scaleNote": "Diagonal split sustains kinetic bounce across mobile feed cards." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Second installment of Issue No. 01 turns typography away from static mass toward kinetic editorial pace.",
+      "strategy": "A crisp diagonal stripe of vivid signal orange cuts from bottom-left corner up through top-right.",
+      "iteration": "Where letter strokes cross the orange diagonal seam, dark ink flips cleanly to paper cream for optical velocity.",
+      "execution": "Stacked THINK above FAST anchors upper and lower space while fine orbital ellipses cluster tightly over the letter N.",
+      "validation": "Color-deficiency checks confirm orange (#F45500) preserves clear edge transitions against both cream and charcoal sections.",
+      "handoff": "Uncoated press runs rely on crisp knockout masking along the 52-degree split so orange inks avoid muddy halftone overlap."
+    }
+  },
+  {
+    "id": "typography-series-instagram-post-51",
+    "project": "typography-series",
+    "title": "03 · Noise / Raw / Real",
+    "subtitle": "Typography Poster Series Plate 03",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "Oxblood Red / #F0EBDB", "scaleNote": "Outline REAL stroke thins slightly on sub-120px thumbnails." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Plate 03 explores tension between gritty cultural noise and personal honesty across three stacked four-letter words.",
+      "strategy": "Deep dyed oxblood paper holds uniform solid cream display rows bisected centrally by a vertical vermilion rule.",
+      "iteration": "Hand-lettered brush script reading stay true interrupts the heavy middle word RAW while bottom letters turn hollow.",
+      "execution": "Dropping fill out of REAL reduces ink weight at the bottom border without sacrificing physical poster height.",
+      "validation": "Greyscale conversion shows bold NOISE and RAW anchor dark crimson sheets well while thin outline hairlines soften when tiny.",
+      "handoff": "Physical posters need minimum 0.5pt white stroke thickness on outlined REAL so crimson substrate avoids filling tight corners."
+    }
+  },
+  {
+    "id": "typography-series-instagram-post-52",
+    "project": "typography-series",
+    "title": "04 · Contrast",
+    "subtitle": "Typography Poster Series Plate 04",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "Bone Cream / Ink Black / Crimson", "scaleNote": "Headline cuts read clearly; twin miniature specimen paragraphs blur below 360px." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Closing sheet 04 leaves heavy compressed blocks behind to test high-contrast editorial serif proportions.",
+      "strategy": "Top headline italic serif leads down into three transparent opacity tests reading 100%, 80%, and 60%.",
+      "iteration": "Placing a faint warm cream Q watermark across the center fuses top display rows with the lower alphabet grid.",
+      "execution": "Left column stacks crisp A through Z uppercase glyphs next to two compact historical specimen body columns.",
+      "validation": "Thumbnail testing confirms italic titles stay legible cleanly yet tiny synthetic specimen paragraphs turn into neutral grey texture on phones.",
+      "handoff": "Digital web specimens should render full-size readable Latin copy instead of compacted ornamental placeholder columns."
+    }
+  },
+  {
+    "id": "logos-frame-20",
+    "project": "logos",
+    "title": "Brewleaf",
+    "subtitle": "Botanical Tea & Beverage Vector Mark (SVG)",
+    "specs": { "dimensions": "585 × 775 SVG", "primaryHex": "#36783D / #A5C845 / #000000", "scaleNote": "Clean three-leaf silhouette scales accurately down to 32px icons." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Natural beverage identity built around freshly unfurled tea leaves rather than traditional teacups or pots.",
+      "strategy": "Vertical composition balances a bright green asymmetrical leaf spray centered directly over softly rounded wordmark type.",
+      "iteration": "Carving clean negative gaps inside the darkest left leaf prevents three overlapping shapes from fusing into one blob.",
+      "execution": "Pure SVG bezier paths pair #36783D emerald leaf shadows with vivid lime (#A5C845, #A8CC41) shoots over friendly lowercase brewleaf.",
+      "validation": "Downscaling cleanly to 64px in contact tests preserves distinct leaf tips though hairline stem curves simplify nicely below 24px.",
+      "handoff": "Vector file exports cleanly right to web app headers or beverage sleeve embossing without extra tracing work."
+    }
+  },
+  {
+    "id": "logos-frame-28",
+    "project": "logos",
+    "title": "Wirex Optics (Wirey Optics)",
+    "subtitle": "Optical Hardware Monogram & Wordmark (SVG)",
+    "specs": { "dimensions": "585 × 775 SVG", "primaryHex": "#0F543F / #B9974D / #292728", "scaleNote": "Interlocking monogram stays tight; delicate crescent orbits soften under 32px." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Precision eyewear and optics concept balancing crisp technical clarity with refined brass hardware character.",
+      "strategy": "Tall W-X hybrid emblem floats above wide square capitals divided cleanly by a sleek tapered horizontal gold rule.",
+      "iteration": "Direct SVG inspection reveals vector text literally spells WIREX OPTICS, differing from the label Wirey Optics stored elsewhere.",
+      "execution": "Layered paths weave emerald crescent arcs (#0F543F) and warm gold orbits (#B9974D) around sharp charcoal serif strokes.",
+      "validation": "Pure SVG curves render crisply at desktop and 64px card widths, though slim gold orbits thin out at tiny mobile favicons.",
+      "handoff": "Confirm final spelling with Sarvesh before publishing signage, and keep a single-colour icon fallback for micro engravings."
+    }
+  },
+  {
+    "id": "logos-a4-1",
+    "project": "logos",
+    "title": "Nexit Construction Ltd",
+    "subtitle": "Architectural Isometric Monogram Plate",
+    "specs": { "dimensions": "595 × 842 (A4 Raster)", "primaryHex": "#B50704 / #000000", "scaleNote": "Bold geometric planes survive cleanly down to 32px app badges." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Structural engineering identity centered around forward progress and solid modular building planes.",
+      "strategy": "Three-dimensional isometric block N pairs architectural depth with heavy geometric capitals for strong site-sign readability.",
+      "iteration": "Punching a sharp white arrow right into the center negative pocket inside the crimson prism adds directional energy.",
+      "execution": "Restrained crimson red (#B50704) and solid black deliver crisp 7.01:1 contrast against bright white A4 background paper.",
+      "validation": "Downsampled 64px contact tests prove the red geometric cube and centered negative arrow stay clear without muddy bleeding.",
+      "handoff": "Because this plate ships only as PNG raster today, hard-hat decals and vehicle wraps still await an SVG vector export."
+    }
+  },
+  {
+    "id": "logos-a4-6",
+    "project": "logos",
+    "title": "Bakers Kitchen",
+    "subtitle": "Artisan Hearth Bakery Emblem",
+    "specs": { "dimensions": "595 × 842 (A4 Raster)", "primaryHex": "Deep Cocoa Brown", "scaleNote": "Interior brick lines fuse below 32px; solid outer dome holds shape." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Warm neighbourhood bakery emblem celebrating wood-fired loaves and handmade home comfort.",
+      "strategy": "An arched masonry brick oven dome frames both a scored bread loaf and small centered heart over classic serif display type.",
+      "iteration": "Unifying illustration and frame under single-ink cocoa brown evokes warm chocolate dust and stamped kraft paper.",
+      "execution": "Thick uniform monoline paths draw radiating oven bricks above thick bold capitals reading BAKERS KITCHEN.",
+      "validation": "Reduced 64px previews keep the semicircular oven dome recognizable while fine diagonal brick joints press closely together.",
+      "handoff": "Stamped paper bags benefit from tracing artwork into clean SVG paths plus crafting a simplified loaf-only micro seal."
+    }
+  },
+  {
+    "id": "logos-a4-7",
+    "project": "logos",
+    "title": "Aunty Didi's Kitchen",
+    "subtitle": "Community Dining Crest Mark",
+    "specs": { "dimensions": "595 × 842 (A4 Raster)", "primaryHex": "Warm Citrus / Cocoa Ink", "scaleNote": "Detailed miniature plates blur completely on small 16–32px app icons." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Home-style food mark created around shared family meals and warm South Asian hospitality.",
+      "strategy": "Five top-down figures sit evenly around a cheerful round orange table covered in colourful plated meals.",
+      "iteration": "Tucking friendly closed happy eyes and a curved smile right into the table center turns geometry into a welcoming mascot.",
+      "execution": "Warm cocoa wordmark Aunty Didi's pairs playful display serif warmth beneath the vibrant citrus dinner illustration.",
+      "validation": "Contact sheet scaling to 64px reveals tiny rice and curry plate details blur rapidly, pointing clearly toward crest use on menus.",
+      "handoff": "Digital app thumbnails need a stripped-back vector mark keeping only the five-seat smiley ring without tiny interior dishes."
+    }
+  },
+  {
+    "id": "logos-a4-9",
+    "project": "logos",
+    "title": "StarTimes",
+    "subtitle": "Dynamic Media Star Identity",
+    "specs": { "dimensions": "595 × 842 (A4 Raster)", "primaryHex": "Signal Gold / Navy Blue", "scaleNote": "High yellow-vs-navy lightness contrast resists colour blindness reliably." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Broadcast and digital media logo concept fusing upward star motion with clear screen legibility.",
+      "strategy": "Diagonal motion ribbons bisect a five-point star cleanly into radiant gold above and deep navy blue below.",
+      "iteration": "Splitting the wordmark weight between heavy bold Star and light slim Times mirrors fast-versus-steady screen rhythm.",
+      "execution": "Crisp pointed motion trails flare diagonally toward top-right without requiring blur gradients or drop shadows.",
+      "validation": "Under Deuteranopia checks, dark navy maintains sharp luminance opposition against gold rays and clean white margins.",
+      "handoff": "Converting crisp pointed facets into clean vector splines prevents anti-aliased tip softening across television broadcast overlays."
+    }
+  },
+  {
+    "id": "logos-frame-11",
+    "project": "logos",
+    "title": "Colgate Concept",
+    "subtitle": "Unofficial Oral Care Redesign Concept",
+    "specs": { "dimensions": "585 × 775 (Raster Study)", "primaryHex": "Clinical Crimson / Aqua Blue", "scaleNote": "Compact shield-plus symbol holds high clarity down to 16px favicons." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Independent concept study (unofficial, unaffiliated with Colgate) reworking clinical dental trust alongside friendly family appeal.",
+      "strategy": "Horizontal lockup seats a compact red heraldic shield directly beside slanted italic typography for streamlined tube labels.",
+      "iteration": "Placing a sharp red medical plus sign inside a gleaming white molar flanked by a lower smile arc compresses three cues neatly.",
+      "execution": "Changing the final suffix letters te to refreshing aqua blue distinguishes brand heritage from clean peppermint freshness.",
+      "validation": "Small 64px tests rank Colgate Concept near the top of this set due to clean shield geometry and bold italic shapes.",
+      "handoff": "Red-vs-aqua pairing works across white cartons, though monochrome embossed tube caps should treat shield cavities carefully."
+    }
+  },
+  {
+    "id": "logos-frame-8",
+    "project": "logos",
+    "title": "Britannia Concept",
+    "subtitle": "Unofficial Heritage Biscuit Concept",
+    "specs": { "dimensions": "585 × 775 (Raster Study)", "primaryHex": "Bakery Maroon / Wheat Gold", "scaleNote": "Inner wheat icon holds weight while thin outer diamond rings pinch small." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Unofficial study (not affiliated with Britannia) framing iconic baked biscuit heritage inside ceremonial Indian lattice geometry.",
+      "strategy": "Stacked symmetry places a dense maroon circular medallion over soft friendly geometric lettering.",
+      "iteration": "Interlocking octagon lines wrap golden central wheat stalks to evoke traditional brass biscuit tins without photographic wheat.",
+      "execution": "Soft lower sans capitals preserve approachable supermarket warmth below rich bakery maroon and toasted wheat gold.",
+      "validation": "Reduced 64px previews keep inner wheat leaves legible while slender outer star chords visually crowd near 32px.",
+      "handoff": "Foil-stamped biscuit wrappers benefit from thickening outer structural lattice lines slightly and extracting clean SVG paths."
+    }
+  },
+  {
+    "id": "slice-society-frame-50",
+    "project": "slice-society",
+    "title": "Frame 50 · Four-Flavour Bottle Lineup",
+    "subtitle": "Packaging Flagship Scene",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "#FAE9D1 / #E2770A", "scaleNote": "Cup colours converge for Orange/Mango under Deuteranopia without label copy." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Created as the centerpiece retail line mockup uniting four cold-pressed fruit drinks on one sunlit cream table.",
+      "strategy": "Staggered height placement brings Orange slightly forward as the hero cup flanked symmetrically by Grape, Mango, and Pineapple.",
+      "iteration": "Fruit-specific crests tint above SLICE SOCIETY on every bottle while keeping bottom-right corner lockups crisp and subtle.",
+      "execution": "Whole and halved real fruits ground clear plastic cups across soft pale tabletop grain framed by pale orange line art.",
+      "validation": "Color-deficiency simulation flags close warmth between Mango and Orange hues, making crisp black typography essential.",
+      "handoff": "Four-column flavour captions along 75% image height rely on espresso ink to sustain clear shelf readability."
+    }
+  },
+  {
+    "id": "slice-society-frame-51",
+    "project": "slice-society",
+    "title": "Frame 51 · Repeating Fruit Pattern & Lockup",
+    "subtitle": "Brand System Specimen",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "#FAE9D1 / #FF7A00 / #1F1914", "scaleNote": "Bold black wordmark dominates cleanly through background fruit motifs." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Establishes core brand lockup proportions independently of plastic bottles before printing sleeves or carrier bags.",
+      "strategy": "Dense uppercase lockup anchors horizontal balance right at vertical mid-point across repeating fruit tile texture.",
+      "iteration": "Two citrus icons bracket center copy: tilted dripping slice mark overhead and symmetric hemisphere badge below.",
+      "execution": "Flat mango, berry, and sliced wheel silhouettes repeat in muted apricot ink so bold black capitals command instant clarity.",
+      "validation": "Greyscale check confirms background wallpaper fades softly behind >12:1 contrast black condensed wordmark letters.",
+      "handoff": "Deliver edge-matched repeat tile coordinates beside vector brackets so bag printers scale wrap patterns accurately."
+    }
+  },
+  {
+    "id": "slice-society-frame-49",
+    "project": "slice-society",
+    "title": "Frame 49 · Freshness in Every Sip",
+    "subtitle": "Editorial Brand Specimen",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "#FAE9D1 / #1F1914 / #FF7A00", "scaleNote": "Left headline stays punchy; body copy retains a typo present in original art." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Built as a clean typographic poster card showcasing tone of voice alongside secondary flavour iconography.",
+      "strategy": "Asymmetric two-column composition leaves generous space on the left for three stacked words against three stacked right icons.",
+      "iteration": "Subtle wallpaper citrus pattern drops far back in contrast compared with Frame 51 so black body lines stay readable.",
+      "execution": "Crisp vertical divider separates giant headline Freshness in Every Sip from vibrant orange citrus, berry, and mango emblems.",
+      "validation": "Original image renders viberant as misspelled body copy inside the archive raster, kept untouched per image-integrity rules.",
+      "handoff": "Layered editorial source files should spellcheck sub-copy to vibrant before sending posters into paid print or outdoor runs."
+    }
+  },
+  {
+    "id": "slice-society-instagram-post-19",
+    "project": "slice-society",
+    "title": "Post 19 · Four-Flavour Hinglish Quad",
+    "subtitle": "Social Campaign Specimen 01",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "Cream / Four Flavour Pastels", "scaleNote": "Soft script overlaps circular tile joins neatly at feed width." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Injects playful conversational Hinglish voice into an everyday cold-pressed social carousel slide.",
+      "strategy": "Even 2x2 grid splits Orange Punch, Berry Boost, Green Detox, and Tropical Mix into distinct flavour wallpaper tiles.",
+      "iteration": "Centering a warm peach circle bridges four separate squares underneath casual brush calligraphy reading darling daling dehydration hua pilo pilo fruit juice thoda.",
+      "execution": "Handwritten dark script sits loosely across pastel citrus rings while a golden half-sun crest anchors the lower edge.",
+      "validation": "Diagonal brush lettering maintains strong dark contrast against soft backgrounds on Instagram mobile viewports.",
+      "handoff": "Future multilingual campaigns can reuse this four-panel tile template by swapping just center disc script layers."
+    }
+  },
+  {
+    "id": "slice-society-instagram-post-20",
+    "project": "slice-society",
+    "title": "Post 20 · 100% Natural Ingredients",
+    "subtitle": "Social Campaign Specimen 02",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "#FAE9D1 / #1F1914", "scaleNote": "Headline fills card well; small 3-column descriptions require zoom below 240px." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Designed to answer ingredient transparency questions directly using three fast clean nutrition points.",
+      "strategy": "Giant two-line display headline commands upper space above a softly shadowed floating cream feature card.",
+      "iteration": "Balanced three-column rhythm replaces dense nutrition tables with bold ink line icons for sugar, preservatives, and fresh fruit.",
+      "execution": "Flat citrus accents tie hand-spoon, bottle shield, and fruit cluster illustrations back into the brand's bottom semicircle seal.",
+      "validation": "Drop shadow depth separates card hierarchy in greyscale though small paragraph captions tighten at compact widths.",
+      "handoff": "Verify body copy typos (gooodness appears inside the right pillar in source art) before scheduling production ad exports."
+    }
+  },
+  {
+    "id": "slice-society-instagram-post-21",
+    "project": "slice-society",
+    "title": "Post 21 · Custom Blending Flow",
+    "subtitle": "Social Campaign Specimen 03",
+    "specs": { "dimensions": "1080 × 1350", "primaryHex": "#FAE9D1 / #FF7A00 / Terracotta", "scaleNote": "Step sidebar creates clean vertical flow across horizontal orange banding." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Promotes build-your-own custom blends by showing customers three simple steps from raw produce to glass.",
+      "strategy": "Wide horizontal orange banner cuts across cream paper while a vertical ivory card drops through both regions.",
+      "iteration": "Shifting word colours between heavy black CUSTOMIZED and rich terracotta DRINKS creates rhythmic vocal emphasis.",
+      "execution": "Slim vertical connectors join orange wedge, crisp green mint leaf, and tall juice cup inside the left process strip.",
+      "validation": "Top semicircle brand badge balances weight above the step rail cleanly without stealing focus from big center headline type.",
+      "handoff": "Component card spacing works cleanly as an interactive Story poll overlay or animated three-step feed reel."
+    }
+  },
+  {
+    "id": "dabur-redesign-1",
+    "project": "dabur-redesign",
+    "title": "Slide 01 · Case Study Cover",
+    "subtitle": "Hero Banyan Presentation Intro",
+    "specs": { "dimensions": "1920 × 1080", "primaryHex": "Botanical Blurred Green / #1C5D48", "scaleNote": "Centered tree sits legible above blurry herbal lab bokeh." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Sets overall presentation thesis: Blending Ayurvedic Wisdom with Modern Science across 16:9 widescreen frames.",
+      "strategy": "Centers the bio-geometric banyan emblem inside soft translucent grid hairlines above blurred herbal amber bottles.",
+      "iteration": "Quiet light bokeh behind clean black Poppins display title keeps focus firmly anchored on the new crisp green crown.",
+      "execution": "Credits Concept & Design by Sarvesh Dabke prominently at lower center to ground unofficial academic presentation authorship.",
+      "validation": "Full-bleed botanical gradient reads comfortably across widescreen monitors while framing crisp geometric leaf contrast.",
+      "handoff": "Maintain subtle hairlines purely inside case-study slides rather than bundling grid strokes inside final brand logomark exports."
+    }
+  },
+  {
+    "id": "dabur-redesign-5",
+    "project": "dabur-redesign",
+    "title": "Slide 05 · Bio-Geometric Grid Construction",
+    "subtitle": "Symmetry & Proportions Slide",
+    "specs": { "dimensions": "1920 × 1080", "primaryHex": "#EEF2EE / #1E5F49 / #BC9856", "scaleNote": "Cleanly holds up to 32px; interior leaf lines crowd tightly at 16px." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Demonstrates mathematical balance behind the unofficial Dabur concept, translating sacred banyan nature into modular geometry.",
+      "strategy": "Split slide matches three concise text explanations on left against large 8-column construction blueprint right.",
+      "iteration": "Vertical grid guides align twin golden trunk channels and hollow inner leaf openings into mirrored bilateral proportions.",
+      "execution": "Horizontal spacing rules separate canopy layers cleanly from horizontal gold crossbar and fanned grey scientific roots.",
+      "validation": "Measured pixels show leaves reach 7.53:1 AAA contrast on white paper, while downscaled 16px crops compress delicate root details.",
+      "handoff": "Export final logo marks stripped of pink magenta guide lines, paired with single-weight simplified icon masters under 24px."
+    }
+  },
+  {
+    "id": "dabur-redesign-7",
+    "project": "dabur-redesign",
+    "title": "Slide 07 · Poppins Wordmark Application",
+    "subtitle": "Brand Typography Slide",
+    "specs": { "dimensions": "1920 × 1080", "primaryHex": "#EEF2EE / #1C5D48 / #BC9856", "scaleNote": "Wide uppercase Poppins letters maintain high clarity down to 120px." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Connects geometric tree symmetry with a friendly open geometric sans family specified explicitly as Poppins Semibold.",
+      "strategy": "Dotted vertical gold line separates specimen alphabet showcase left from live green DABUR brand lockup application right.",
+      "iteration": "Wide uppercase tracking under thin yellow hairline anchors AYURVEDIC SCIENCE & WELLNESS stably beneath heavy stem weights.",
+      "execution": "Spec label cleanly lists Font: Poppins and Weight: Semibold-96 right under Aa-Ll specimen glyphs over soft structural boxes.",
+      "validation": "High dark green ink luminance against subtle warm bone tiles keeps lockup wordmark strongly visible under low-contrast displays.",
+      "handoff": "Include Poppins webfont licence notes and specify optical letter-spacing tokens (+0.08em uppercase subtitle) in CSS variables."
+    }
+  },
+  {
+    "id": "dabur-redesign-8",
+    "project": "dabur-redesign",
+    "title": "Slide 08 · Legacy vs New Comparison",
+    "subtitle": "Before & After Concept Slide",
+    "specs": { "dimensions": "1920 × 1080", "primaryHex": "Bright Lime-Orange vs Forest-Gold", "scaleNote": "Dramatic reduction from loose hand-drawn leaves into symmetric modular silhouette." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Directly contrasts Dabur's familiar multi-leaf orange-figure trademark with the geometric three-tone banyan concept.",
+      "strategy": "Side-by-side layout pairs existing artwork left (Traditional, Complex, Organic) opposite redesigned wordmark lockup right.",
+      "iteration": "Tightening dispersed irregular oval leaves into unified geometric clusters reduces jagged edge noise dramatically at mid scale.",
+      "execution": "Swapping flowing green brush script for solid uppercase DABUR realigns visual gravity across medical packs and digital screens.",
+      "validation": "Visual inspection matches the deck's clean reduction objective while interactive drag comparison lets visitors scrutinize spacing.",
+      "handoff": "Slide comparison explicitly honors heritage roots while leaving final real-brand ownership completely distinct as an unofficial study."
+    }
+  },
+  {
+    "id": "dabur-redesign-10",
+    "project": "dabur-redesign",
+    "title": "Slide 10 · Packaging, App & Clinical Mockups",
+    "subtitle": "Surface Versatility Slide",
+    "specs": { "dimensions": "1920 × 1080", "primaryHex": "Clean Neutral / #1C5D48", "scaleNote": "Carton and pocket lockups read clearly; iOS homescreen badge sits very small." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Validates Slide 4's Versatility goal across consumer phones, retail shelf cartons, and clinical healthcare uniforms.",
+      "strategy": "Three evenly spaced columns position App Icon, Product Pack, and Lab Coat mockups side by side on bright white.",
+      "iteration": "Center white square app badge sets generous breathing margins around small emblem leaves over muted banyan wallpaper.",
+      "execution": "Full vertical lockup scales smoothly up minimalist white carton sides while small chest embroidery rests neatly above coat pockets.",
+      "validation": "Inspected crops confirm product carton readability while proving the micro app icon needs high contrast to hold crown gaps.",
+      "handoff": "Embroidery specs for clinical lab coats should supply simplified solid leaves omitting hairline inner leaf outlines under 25mm."
+    }
+  },
+  {
+    "id": "undefined-streetwear-desktop-8",
+    "project": "undefined-streetwear",
+    "title": "Desktop 8 · Single Technical Drop Screen",
+    "subtitle": "Only Screen in Archive (1440 × 1152)",
+    "specs": { "dimensions": "1440 × 1152", "primaryHex": "#040204 / #CB0CF0 / #0C2F2A", "scaleNote": "White headline & magenta CTA pop sharply; small telemetry headers blend dark." },
+    "ownerNote": "",
+    "stages": {
+      "discovery": "Documents the single static desktop screen framing Undefined's limited jacket drop like a diagnostic console.",
+      "strategy": "Asymmetric 52%/40% split aligns giant display copy left beside a chamfered emerald portrait card right.",
+      "iteration": "Offset glitch slices on UNDEFINED and a blurred right R margin amplify kinetic edge tension without cluttering product copy.",
+      "execution": "Header telemetry bar pairs PROTOCOL V2.4 and TOKYO_03 status opposite REDUCE MOTION toggle above 85% bottom loader.",
+      "validation": "Dark ground (#040204, 77.5%) boosts white ink sharply while muted SYSTEM/STOCK/DROP headers approach lower contrast thresholds.",
+      "handoff": "Expanding beyond one screen requires mobile stack rules plus UI states for CONFIG and checkout flows."
+    }
+  }
+]

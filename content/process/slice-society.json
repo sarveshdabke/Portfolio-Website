@@ -1,0 +1,75 @@
+{
+  "slug": "slice-society",
+  "title": "Slice Society",
+  "ownerNotes": {
+    "discovery": "",
+    "strategy": "",
+    "iteration": "",
+    "execution": "",
+    "validation": "",
+    "handoff": ""
+  },
+  "stages": [
+    {
+      "key": "discovery",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Slice Society is a cold-pressed juice brand and packaging concept built around bright fruit flavours instead of clinical bottles. Every plate in the archive leads with cup colour and bold display type. Secondary copy stays brief and sits cleanly below the headline.",
+        "No user survey or written brief survives alongside these files, because the process folder is empty. Looking closely at the six finished plates still makes the goal clear. They aim to group four cold-pressed SKUs under one citrus emblem while building reusable templates for social feeds."
+      ],
+      "bullets": [
+        { "text": "Four flavours appear on Frame 50: Grape, Orange, Mango, and Pineapple.", "provenance": "design" },
+        { "text": "Instagram Post 22 stays out of the public set because red reviewer marks cover the cups.", "provenance": "measured" }
+      ]
+    },
+    {
+      "key": "strategy",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Frames 49 and 51 define the visual grammar before a single cup appears. Warm cream backgrounds anchor every canvas cleanly. Black condensed capitals and amber citrus accents repeat across bottles, patterned wallpapers, and campaign cards.",
+        "Frame 51 sets the primary lockup rules. Uppercase SLICE SOCIETY sits between two simple orange-slice marks above FRESH COLD-PRESSED JUICES. Meanwhile Frame 49 splits display lettering on the left from three stacked fruit icons behind a crisp black line."
+      ]
+    },
+    {
+      "key": "iteration",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Comparing Frame 49 with Frame 51 shows how the surface pattern tuned itself for text readability. Frame 51 repeats thick fruit silhouettes all over the sheet. On Frame 49, those outlines fade into a quiet low-contrast wallpaper behind black headlines.",
+        "Three Instagram layouts push the social identity into distinct formats. Post 19 adds handwritten Hinglish script over a four-flavour quad. By contrast, Post 21 bisects an orange band with a slim three-step blend strip showing slice, leaf, and glass."
+      ]
+    },
+    {
+      "key": "execution",
+      "provenance": ["design"],
+      "paragraphs": [
+        "Frame 50 anchors the line with four clear plastic cups standing in shallow perspective. Concord grape, Valencia orange, Alphonso mango, and pineapple yellow sit beside fresh cut fruit on stone. Real produce links the flat vector pattern back to pressed juice.",
+        "Each cup tints its tiny berry crest to match the drink inside while keeping SLICE SOCIETY in black ink. Faint fruit line drawings tuck into the top and bottom corners. A small bottom-right lockup seals the frame without crowding the middle cups."
+      ],
+      "bullets": [
+        { "text": "Instagram Post 19 groups Orange Punch, Berry Boost, Green Detox, and Tropical Mix into pastel circles.", "provenance": "design" },
+        { "text": "Nutrition pillars on Post 20 list three points: No Added Sugars, No Artificial Preservatives, and Made With Fresh Fruits.", "provenance": "design" },
+        { "text": "Custom blend instructions on Post 21 connect citrus slice, mint leaf, and glass icons down a cream sidebar.", "provenance": "design" }
+      ]
+    },
+    {
+      "key": "validation",
+      "provenance": ["measured", "derived"],
+      "paragraphs": [
+        "Pixel checks on Frame 50 confirm clear separation between the cream ground and dark bottle labels. Sampled cream (#FAE9D1) covers 47.2% of the scene. Primary orange (#E2770A) hits 6.18:1 contrast against black text, keeping product names crisp.",
+        "Greyscale and colour-blind checks reveal one shelf risk for the cup line. Under Deuteranopia and Protanopia filters, the Orange and Mango cups shift toward very close warm yellow-tan shades. Keeping bold black flavour subtitles below each mark prevents mix-ups."
+      ],
+      "bullets": [
+        { "text": "Scaling down to 120px thumbnails leaves cup silhouettes clear while subtle cream watermarks fade away.", "provenance": "measured" },
+        { "text": "Condensed display lettering appears to follow a grotesk cut similar to DIN Condensed, though Sarvesh must confirm the exact font.", "provenance": "derived" }
+      ]
+    },
+    {
+      "key": "handoff",
+      "provenance": ["design", "measured"],
+      "paragraphs": [
+        "Handoff centers on four palette values measured from the plates: cream substrate (#FBF6EE / #FAE9D1), Valencia orange (#FF7A00 / #E2770A), yellow accent (#FFC700), and dark espresso ink (#1F1914). Body copy should avoid pale peach backgrounds unless framed inside a cream card.",
+        "To finish production specs, Sarvesh can confirm original typography names and export layered SVG vectors for the slice icons. Supplying a clean Post 22 image without reviewer boxes would also complete the social archive."
+      ]
+    }
+  ]
+}

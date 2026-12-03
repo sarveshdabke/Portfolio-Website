@@ -1,0 +1,75 @@
+{
+  "slug": "dabur-redesign",
+  "title": "Dabur Logo Redesign",
+  "ownerNotes": {
+    "discovery": "",
+    "strategy": "",
+    "iteration": "",
+    "execution": "",
+    "validation": "",
+    "handoff": ""
+  },
+  "stages": [
+    {
+      "key": "discovery",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Dabur Logo Redesign is an unofficial concept study by Sarvesh Dabke, not affiliated with Dabur. The twelve-slide presentation begins by asking how a 135-year Ayurvedic household mark can move toward modern clinical interfaces without losing its sacred banyan tree identity.",
+        "Slides 2 and 3 frame three pain points in the existing brand emblem shown for comparison. First, thin hand-drawn leaves clutter tiny spaces like mobile app icons. Second, layered details hinder crisp digital scaling. Third, the warm legacy look signals herbs more strongly than laboratory precision."
+      ],
+      "bullets": [
+        { "text": "Slide 1 titles the deck: Blending Ayurvedic Wisdom with Modern Science.", "provenance": "design" },
+        { "text": "No earlier sketch files appear outside the finished twelve presentation slides (source-assets/process/dabur-redesign/ is empty).", "provenance": "measured" }
+      ]
+    },
+    {
+      "key": "strategy",
+      "provenance": ["design"],
+      "paragraphs": [
+        "Slide 4 breaks the concept strategy into four clear targets: Simplify, Modernize, Versatility, and Heritage. Every design choice removes small irregular twigs while keeping the central banyan tree intact as a symbol of shelter and natural wellness.",
+        "Colour direction in Slide 6 reinforces that bridge between traditional practice and science. Deep Forest Green represents herbal purity, Muted Gold recalls long-standing consumer trust, and Scientific Grey anchors the roots and small metadata labels."
+      ],
+      "bullets": [
+        { "text": "Target surfaces printed on Slide 4 span from a small medicine strip to a smartphone app icon.", "provenance": "design" },
+        { "text": "Declared deck hex palette on Slide 6: #1C5D48 Leaves, #BC9856 Stem, and #83898E Roots.", "provenance": "design" }
+      ]
+    },
+    {
+      "key": "iteration",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Slide 8 places the traditional Dabur emblem directly beside the redesigned concept to show each structural trade-off clearly. On the left sit scattered dark-green oval leaves and a sweeping script wordmark above an orange figure-shaped trunk.",
+        "On the right, that organic asymmetry locks into rigid bilateral balance. Two inner leaves open into crisp white hollow silhouettes flanking a three-pronged gold center branch. Because no preliminary drafts exist in this archive, Slide 8 acts as the core before-and-after record."
+      ]
+    },
+    {
+      "key": "execution",
+      "provenance": ["design", "derived"],
+      "paragraphs": [
+        "Construction lines on Slide 5 map the new banyan tree onto an eight-column grid paired with horizontal spacing bands. Bold outer dark-green leaves form a tight circular dome, supported below by twin parallel gold trunks resting on a flat horizontal bar.",
+        "Slide 7 specifies Poppins at Semibold weight for clean, approachable uppercase DABUR lettering above tracked AYURVEDIC SCIENCE & WELLNESS sub-copy. Slide 10 then tests the lockup across an iOS-style app badge, a tall carton box, and a white clinical lab coat."
+      ]
+    },
+    {
+      "key": "validation",
+      "provenance": ["design", "measured"],
+      "paragraphs": [
+        "Inside Slide 9, the presentation deck states an 80% noise reduction and claims the new mark stays clear down to 16x16 pixels. Treat both figures strictly as self-reported deck goals from the artwork rather than third-party usability data.",
+        "Our pixel test crops the Slide 5 banyan emblem directly down to 120px, 64px, 32px, and 16px side by side. The round outer leaf crown holds cleanly down to 32px, yet fine grey root spikes and open inner leaf veins merge tightly once squeezed into 16x16px."
+      ],
+      "bullets": [
+        { "text": "Measured slide pixels show Deep Forest Green (#1E5F49) achieves 7.53:1 WCAG AAA contrast on white paper.", "provenance": "measured" },
+        { "text": "Sampled Muted Gold (#C1A46B) sits at 2.39:1 against white, meaning gold works for stems and rules rather than body copy.", "provenance": "measured" },
+        { "text": "Under Deuteranopia and Protanopia simulations, green leaves stay noticeably darker than gold trunks so shape hierarchy survives.", "provenance": "measured" }
+      ]
+    },
+    {
+      "key": "handoff",
+      "provenance": ["design", "measured"],
+      "paragraphs": [
+        "Implementation relies on exact Slide 6 and Slide 7 specs: Poppins Semibold for wordmarks, Deep Forest Green (#1C5D48), Muted Gold (#BC9856), and Slate Grey (#83898E). High-contrast packaging applications should avoid thin multi-root paths when embossing under 12mm wide.",
+        "Slide 12 closes the deck with Sarvesh's portfolio link and an earlier contact address. Providing the raw standalone SVG file of the banyan emblem later would replace cropped slide imagery across future developer builds."
+      ]
+    }
+  ]
+}

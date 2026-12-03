@@ -1,0 +1,40 @@
+<svg width="960" height="500" viewBox="0 0 960 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="500" fill="#191716"/>
+  <text x="28" y="34" font-family="monospace" font-size="14" fill="#EEE7D7">LOGOMARKS — STRUCTURAL GEOMETRY BREAKDOWN (SELECTED MARKS)</text>
+  <!-- Nexit Isometric N + Negative Arrow -->
+  <g transform="translate(36, 64)">
+    <rect width="205" height="240" fill="rgba(238,231,215,0.04)" stroke="rgba(238,231,215,0.2)"/>
+    <polygon points="48,55 48,165 76,178 76,92 128,175 156,162 156,52 128,40 128,125 76,42" fill="none" stroke="#FF4F12" stroke-width="2"/>
+    <polygon points="86,95 118,118 86,140" fill="none" stroke="#EEE7D7" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <text x="102" y="216" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">NEXIT: 30° ISOMETRIC + ARROW</text>
+  </g>
+  <!-- Brewleaf Vector Arcs -->
+  <g transform="translate(264, 64)">
+    <rect width="205" height="240" fill="rgba(238,231,215,0.04)" stroke="rgba(238,231,215,0.2)"/>
+    <path d="M62 66 Q112 78 118 164 Q64 152 62 66 Z" fill="none" stroke="#9DC183" stroke-width="2"/>
+    <path d="M108 42 Q122 72 118 118" fill="none" stroke="#A5C845" stroke-width="2"/>
+    <path d="M118 116 L154 116 Q148 152 114 162" fill="none" stroke="#A8CC41" stroke-width="2"/>
+    <line x1="36" y1="184" x2="170" y2="184" stroke="#EEE7D7" stroke-dasharray="4 3"/>
+    <text x="102" y="216" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">BREWLEAF: 3-LEAF VECTOR CLUSTER</text>
+  </g>
+  <!-- Britannia Concentric Lattice -->
+  <g transform="translate(492, 64)">
+    <rect width="205" height="240" fill="rgba(238,231,215,0.04)" stroke="rgba(238,231,215,0.2)"/>
+    <circle cx="102" cy="112" r="64" fill="none" stroke="#E0919E" stroke-width="1.8"/>
+    <polygon points="102,48 166,112 102,176 38,112" fill="none" stroke="#E0919E" stroke-width="1.4"/>
+    <circle cx="102" cy="112" r="42" fill="none" stroke="#E6C78A" stroke-width="2"/>
+    <line x1="102" y1="48" x2="102" y2="176" stroke="rgba(238,231,215,0.3)" stroke-dasharray="3 3"/>
+    <text x="102" y="216" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">BRITANNIA: OCTAGONAL LATTICE</text>
+  </g>
+  <!-- Colgate Shield + Tooth -->
+  <g transform="translate(720, 64)">
+    <rect width="205" height="240" fill="rgba(238,231,215,0.04)" stroke="rgba(238,231,215,0.2)"/>
+    <path d="M52 54 L152 54 L152 128 L102 162 L52 128 Z" fill="none" stroke="#E0919E" stroke-width="2"/>
+    <line x1="102" y1="74" x2="102" y2="122" stroke="#EEE7D7" stroke-width="2"/>
+    <line x1="84" y1="98" x2="120" y2="98" stroke="#EEE7D7" stroke-width="2"/>
+    <path d="M72 132 Q102 148 132 132" fill="none" stroke="#9DC183" stroke-width="2"/>
+    <text x="102" y="216" text-anchor="middle" font-family="monospace" font-size="11" fill="#EEE7D7">COLGATE: SHIELD + MEDICAL PLUS</text>
+  </g>
+  <text x="28" y="368" font-family="monospace" font-size="12" fill="#B8B0A0">LOCKUP RATIO RULE: Symbol height ranges from 1.7x wordmark height (Colgate) to 2.9x wordmark height (Brewleaf/Nexit).</text>
+  <text x="28" y="394" font-family="monospace" font-size="12" fill="#B8B0A0">MICRO-SCALE RISK: Bakers Kitchen thin interior arcs + Aunty Didi's small dish illustrations fuse below 32px.</text>
+</svg>

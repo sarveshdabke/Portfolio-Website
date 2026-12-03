@@ -1,0 +1,37 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="540" fill="#191716"/>
+  <text x="32" y="38" font-family="monospace" font-size="14" fill="#EEE7D7">SLIDE 5 — DERIVED BIO-GEOMETRIC GRID &amp; SYMMETRY MAP</text>
+  <!-- Left 3-tier spec block skeleton -->
+  <g stroke="rgba(238,231,215,0.28)" fill="rgba(238,231,215,0.04)">
+    <rect x="44" y="96" width="380" height="92"/>
+    <rect x="44" y="212" width="380" height="92"/>
+    <rect x="44" y="328" width="380" height="118"/>
+  </g>
+  <text x="60" y="138" font-family="monospace" font-size="13" fill="#B8B0A0">TIER 1: CIRCULAR GRID</text>
+  <text x="60" y="254" font-family="monospace" font-size="13" fill="#B8B0A0">TIER 2: MATHEMATICAL ORDER</text>
+  <text x="60" y="382" font-family="monospace" font-size="13" fill="#B8B0A0">TIER 3: VERTICAL ROOTS</text>
+  <!-- Right 8-col geometric construction -->
+  <g transform="translate(530, 82)">
+    <rect x="0" y="0" width="340" height="390" fill="rgba(28,93,72,0.14)" stroke="rgba(238,231,215,0.2)"/>
+    <!-- Vertical 8 cols -->
+    <line x1="42.5" y1="0" x2="42.5" y2="390" stroke="rgba(238,231,215,0.16)"/>
+    <line x1="85" y1="0" x2="85" y2="390" stroke="rgba(238,231,215,0.16)"/>
+    <line x1="127.5" y1="0" x2="127.5" y2="390" stroke="rgba(238,231,215,0.16)"/>
+    <line x1="170" y1="0" x2="170" y2="390" stroke="#FF6B35" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="212.5" y1="0" x2="212.5" y2="390" stroke="rgba(238,231,215,0.16)"/>
+    <line x1="255" y1="0" x2="255" y2="390" stroke="rgba(238,231,215,0.16)"/>
+    <line x1="297.5" y1="0" x2="297.5" y2="390" stroke="rgba(238,231,215,0.16)"/>
+    <!-- Horizontal spacing guides -->
+    <line x1="0" y1="52" x2="340" y2="52" stroke="rgba(255,107,53,0.45)"/>
+    <line x1="0" y1="125" x2="340" y2="125" stroke="rgba(255,107,53,0.45)"/>
+    <line x1="0" y1="205" x2="340" y2="205" stroke="rgba(255,107,53,0.45)"/>
+    <line x1="0" y1="290" x2="340" y2="290" stroke="rgba(255,107,53,0.45)"/>
+    <!-- Enclosing circular crown arc + trunk axis + root fan -->
+    <circle cx="170" cy="148" r="108" fill="none" stroke="#BC9856" stroke-width="2" stroke-dasharray="6 4"/>
+    <line x1="158" y1="138" x2="158" y2="275" stroke="#BC9856" stroke-width="2"/>
+    <line x1="182" y1="138" x2="182" y2="275" stroke="#BC9856" stroke-width="2"/>
+    <line x1="45" y1="278" x2="295" y2="278" stroke="#BC9856" stroke-width="2"/>
+    <path d="M170 278 L112 340 M170 278 L142 355 M170 278 L170 364 M170 278 L198 355 M170 278 L228 340" stroke="#83898E" stroke-width="2"/>
+    <text x="170" y="415" text-anchor="middle" font-family="monospace" font-size="12" fill="#EEE7D7">MIRRORED SYMMETRY AXIS + CIRCULAR CROWN</text>
+  </g>
+</svg>

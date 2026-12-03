@@ -1,0 +1,681 @@
+[
+  {
+    "slug": "phishguard-ai",
+    "name": "PhishGuard AI",
+    "repoUrl": "https://github.com/sarveshdabke/PhishGuard-AI",
+    "oneLiner": "Static phishing email analyzer with live threat-intel lookups, MITRE ATT&CK mapping, and a Groq verdict layer.",
+    "summary": "Parses uploaded .eml files without executing content to check sender authentication (SPF, DKIM, DMARC), suspicious URLs, and attachment metadata. Extracts IOCs to verify against VirusTotal, AbuseIPDB, URLhaus, and AlienVault OTX before calculating a weighted 0 to 100 risk score and AI verdict.",
+    "status": "v2.0 active per README",
+    "features": [
+      "Static .eml parsing of headers, URLs, body, and attachments without execution",
+      "SPF, DKIM, DMARC checks and sender/return-path domain mismatch detection",
+      "URL heuristics for raw IP links, punycode, shorteners, and brand lookalikes",
+      "SHA-256 attachment hashing with extension and MIME mismatch checks",
+      "Live VirusTotal, AbuseIPDB, URLhaus, and AlienVault OTX lookups per IOC",
+      "Automatic MITRE ATT&CK technique mapping and weighted 0 to 100 risk scoring",
+      "Groq AI threat verdict grounded in structured evidence with rule-based fallback",
+      "Three UI themes (Light, Dark, Cyberpunk) and 10 synthetic .eml fixtures"
+    ],
+    "stack": ["Python 3.11+", "FastAPI", "React 19", "Tailwind CSS 4", "SQLite", "Groq API"],
+    "flow": {
+      "stages": [
+        { "id": "upload", "label": "Upload .eml file" },
+        { "id": "parse", "label": "Static email parse" },
+        { "id": "checks", "label": "Headers, URLs & Attachments + IOCs" },
+        { "id": "intel", "label": "Live threat-intel lookups" },
+        { "id": "mitre", "label": "MITRE ATT&CK map" },
+        { "id": "risk", "label": "Weighted risk score" },
+        { "id": "ai", "label": "AI verdict + fallback" },
+        { "id": "ui", "label": "SOC dashboard" }
+      ],
+      "errorBranch": {
+        "from": "intel",
+        "label": "Fail-safe provider fallback continues pipeline if API is offline"
+      }
+    },
+    "howToRun": [
+      { "label": "Clone repository", "cmd": "git clone https://github.com/sarveshdabke/PhishGuard-AI.git\ncd PhishGuard-AI" },
+      { "label": "Backend setup (FastAPI)", "cmd": "cd backend\npip install -r requirements.txt\ncp .env.example .env\nuvicorn app.main:app --reload" },
+      { "label": "Frontend setup (React)", "cmd": "cd frontend\nnpm install\nnpm run dev" }
+    ],
+    "preview": "dev-phishguard-ai-darkthemedashboard",
+    "images": [
+      "dev-phishguard-ai-darkthemedashboard",
+      "dev-phishguard-ai-lightthemedashboard",
+      "dev-phishguard-ai-cyberthemedashboard",
+      "dev-phishguard-ai-overallemailscan",
+      "dev-phishguard-ai-headersreport",
+      "dev-phishguard-ai-urlsreport",
+      "dev-phishguard-ai-attachmentsreport",
+      "dev-phishguard-ai-iocsreportv2",
+      "dev-phishguard-ai-mitreattachreport",
+      "dev-phishguard-ai-aiverdict",
+      "dev-phishguard-ai-iocsreport"
+    ],
+    "live": null,
+    "docsUrl": "https://github.com/sarveshdabke/PhishGuard-AI/blob/main/docs/PhishGuard_AI_Project_Theory.docx",
+    "releases": [],
+    "credits": [],
+    "notes": [
+      "README lists backend and frontend deployments as 'Coming Soon'; live deployment confirmation pending from owner.",
+      "V3 items listed in README roadmap (planned, not built): exportable PDF investigation reports, authentication, analyst notes, IOC search/filtering, Docker setup."
+    ],
+    "languages": [
+      { "name": "Python", "bytes": 50499 },
+      { "name": "JavaScript", "bytes": 47118 },
+      { "name": "CSS", "bytes": 3995 },
+      { "name": "HTML", "bytes": 2067 }
+    ],
+    "lastCommit": "2026-09-13",
+    "license": "MIT (per README)",
+    "fetchedAt": "2026-12-01",
+    "fetchedFromGitHub": true,
+    "ownerNotes": {
+      "hook": "",
+      "visuals": "",
+      "problem": "",
+      "architecture": "",
+      "challenges": "",
+      "results": ""
+    },
+    "stages": {
+      "hook": {
+        "provenance": ["measured", "design"],
+        "paragraphs": [
+          "PhishGuard AI checks suspicious raw emails without running untrusted payloads. It scores headers, URLs, and file hashes using explicit weights. Only then does Groq explain what triggered the risk rating in plain English.",
+          "Both FastAPI services and the React investigation interface live in one 77-file repository updated through September 2026. Eleven screenshots capture Light, Dark, and Cyberpunk modes alongside live IOC badges and MITRE ATT&CK technique tables."
+        ]
+      },
+      "visuals": {
+        "provenance": ["design"],
+        "paragraphs": [
+          "Eleven UI frames show every screen of the React workspace: Overall Scan, Headers, URLs, Attachments, IOCs, MITRE ATT&CK, and AI Verdict. Source code and the Word theory doc sit linked above, while backend and frontend deployments keep their README Coming Soon status."
+        ]
+      },
+      "problem": {
+        "provenance": ["design", "derived"],
+        "paragraphs": [
+          "Many demo phishing tools feed raw email bodies directly into an LLM prompt. Two flaws appear fast. Attacker HTML can skew model output, and analysts cannot trace arbitrary severity numbers back to header signals.",
+          "PhishGuard AI separates static extraction (email_parser.py, header_analyzer.py, url_analyzer.py, attachment_analyzer.py) from live reputation lookups. Each uploaded sample outputs auditable SHA-256 hashes, SPF/DKIM/DMARC flags, and repeatable weights."
+        ]
+      },
+      "architecture": {
+        "provenance": ["measured"],
+        "paragraphs": [
+          "FastAPI mounts upload.py and analyze.py routes over modular Python services inside backend/app/services/ with SQLite history via database.py. Ten synthetic .eml fixtures in sample_emails/ range from safe receipts to archive traps.",
+          "React 19 renders dedicated tabs (HeaderTab.jsx, UrlTab.jsx, AttachmentTab.jsx, IocTab.jsx, MitreTab.jsx, AiVerdictTab.jsx) connected through services/api.js. Backend pytest files verify header, URL, and risk modules."
+        ]
+      },
+      "challenges": {
+        "provenance": ["measured", "derived"],
+        "paragraphs": [
+          "Calling VirusTotal, AbuseIPDB, URLhaus, and OTX one at a time slows scans and breaks on rate limits. Checking provider_manager.py shows how check_iocs_batch caps items at five per type and awaits providers via asyncio.gather.",
+          "Merging verdicts posed another tricky bug when one string matched both domain and URL extractors. Appending results per value inside provider_manager.py preserves every hit, while risk_engine.py blends five explicit weights into a 0 to 100 cap."
+        ]
+      },
+      "results": {
+        "provenance": ["measured", "design"],
+        "paragraphs": [
+          "Code telemetry records 50,499 bytes of Python logic and 47,118 bytes of JavaScript frontend components with backend pytest coverage. All planned V2 threat lookups and MITRE mappings work today, while PDF reports and auth remain V3 README roadmap goals."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "astra-ai",
+    "name": "Astra AI",
+    "repoUrl": "https://github.com/sarveshdabke/Astra-AI",
+    "oneLiner": "Real-time AI developer workspace with topic channels, a sandboxed code playground, memory cards, and learning roadmaps.",
+    "summary": "Combines a 1-on-1 AI coding assistant with multiplayer Socket.io topic channels where participants can summon @ai into the thread. Includes an in-browser JS/HTML iframe playground with 4-pillar code audit, persistent developer memory cards, learning roadmaps, a prompt marketplace, room challenges, and Web Speech voice controls.",
+    "status": "Complete full-stack app",
+    "features": [
+      "1-on-1 AI assistant with conversation history and context recall",
+      "Multi-user Socket.io topic channels (#web-dev, #ai-tech, #ui-ux) with @ai summoning",
+      "Sandboxed in-browser JS/HTML/CSS playground with live iframe console",
+      "4-pillar AI code review (security, performance, best practices, rewrite)",
+      "Persistent developer memory cards injected automatically into prompts",
+      "AI-generated 5-milestone learning roadmaps and prompt marketplace with forks",
+      "Timed room challenges evaluated by an AI judge on a 0 to 100 rubric",
+      "Speech-to-text input and speech synthesis voice output via Web Speech API"
+    ],
+    "stack": ["React 19", "Vite", "Tailwind CSS", "Node.js", "Express", "MongoDB Atlas", "Socket.io", "Groq", "Google OAuth"],
+    "flow": {
+      "stages": [
+        { "id": "auth", "label": "Auth / Guest access" },
+        { "id": "chat", "label": "1-on-1 AI & Voice" },
+        { "id": "channels", "label": "Topic channels + @ai" },
+        { "id": "sandbox", "label": "Iframe code playground" },
+        { "id": "memory", "label": "Memory cards & prompts" },
+        { "id": "roadmaps", "label": "Roadmaps & AI judge" }
+      ],
+      "errorBranch": null
+    },
+    "howToRun": [
+      { "label": "Clone repository", "cmd": "git clone https://github.com/sarveshdabke/Astra-AI.git\ncd Astra-AI" },
+      { "label": "Backend setup (Express + Socket.io)", "cmd": "cd server\nnpm install\ncp .env.example .env\nnpm start" },
+      { "label": "Frontend setup (React + Vite)", "cmd": "cd client\nnpm install\ncp .env.example .env\nnpm run dev" }
+    ],
+    "preview": "dev-astra-ai-screenshot-248",
+    "images": [
+      "dev-astra-ai-screenshot-248",
+      "dev-astra-ai-screenshot-249",
+      "dev-astra-ai-screenshot-252",
+      "dev-astra-ai-screenshot-251",
+      "dev-astra-ai-screenshot-250",
+      "dev-astra-ai-screenshot-253",
+      "dev-astra-ai-screenshot-254",
+      "dev-astra-ai-screenshot-255",
+      "dev-astra-ai-screenshot-246",
+      "dev-astra-ai-screenshot-247"
+    ],
+    "live": null,
+    "docsUrl": null,
+    "releases": [],
+    "credits": [],
+    "notes": [
+      "No live demo link is documented in the README.",
+      "Includes a GitHub Actions workflow pinging /health every 14 minutes to prevent free-tier server sleep."
+    ],
+    "languages": [
+      { "name": "JavaScript", "bytes": 275979 },
+      { "name": "CSS", "bytes": 10292 },
+      { "name": "HTML", "bytes": 1106 }
+    ],
+    "lastCommit": "2026-09-29",
+    "license": "MIT",
+    "fetchedAt": "2026-12-01",
+    "fetchedFromGitHub": true,
+    "ownerNotes": {
+      "hook": "",
+      "visuals": "",
+      "problem": "",
+      "architecture": "",
+      "challenges": "",
+      "results": ""
+    },
+    "stages": {
+      "hook": {
+        "provenance": ["measured", "design"],
+        "paragraphs": [
+          "Astra AI expands single-player developer chat into a live workspace with channels, code sandboxes, and persistent memory cards. Users summon AI straight inside shared topic threads, test scripts in-browser, and join timed coding challenges.",
+          "Seventy repository files combine React 19, Vite, Node.js, Express, MongoDB Atlas, and Socket.io over Groq inference. Ten demo screenshots illustrate every room, playground, roadmap, and memory screen."
+        ]
+      },
+      "visuals": {
+        "provenance": ["design"],
+        "paragraphs": [
+          "Ten captured screens walk through login, Google OAuth, private chat, group topic rooms, the iframe sandbox, prompt marketplace, memory vault, learning roadmaps, room challenges, and AI judge verdicts. No live hosted demo URL appears in the README."
+        ]
+      },
+      "problem": {
+        "provenance": ["design", "derived"],
+        "paragraphs": [
+          "Most AI chats wipe coding preferences between sessions and keep teammates apart in separate windows. Switching tabs between chat replies, test editors, and career notes breaks focus cleanly.",
+          "Astra AI keeps private chat, group topic rooms (#web-dev, #ai-tech, #ui-ux), browser execution, and saved prompts under one dark client. Saved Memory Cards inject user tech stacks into prompts without manual re-typing."
+        ]
+      },
+      "architecture": {
+        "provenance": ["measured"],
+        "paragraphs": [
+          "Backend setup inside server/index.mjs binds seven Express API routes (auth, chat, rooms, prompts, memory, roadmaps, challenges) onto Mongoose schemas. A paired Socket.io server broadcasts live channel messages and active presence.",
+          "Frontend modules organize ChatMessage.jsx, CodePlayground.jsx, RoomView.jsx, MemoryCards.jsx, LearningRoadmaps.jsx, PromptMarketplace.jsx, and RoomChallenges.jsx beside voice hooks in useVoice.js. GitHub Actions ping /health every 14 minutes."
+        ]
+      },
+      "challenges": {
+        "provenance": ["measured", "derived"],
+        "paragraphs": [
+          "Injecting developer preferences into chats without bloating prompt length demanded clean formatting. Inspecting buildSystemPrompt inside server/index.mjs shows how stored MemoryCard fields compile into short topic, content, and confidence lines.",
+          "Running arbitrary JavaScript from chat suggestions inside CodePlayground.jsx created security exposure. Rendering user scripts inside a sandboxed iframe with intercepted console logs isolates execution away from the host DOM."
+        ]
+      },
+      "results": {
+        "provenance": ["measured"],
+        "paragraphs": [
+          "JavaScript totals 275,979 bytes alongside 10,292 bytes of CSS, covering all Express API routes and React workspaces. Remaining pre-release items include restricting wildcard CORS origins and publishing a production demo URL."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "website-scanner",
+    "name": "Website Scanner",
+    "repoUrl": "https://github.com/sarveshdabke/Website-Scanner",
+    "oneLiner": "Audits a website URL for SEO, PageSpeed performance, and security headers with live scan streaming and AI fixes.",
+    "summary": "Runs parallel SEO (Cheerio), performance (Google PageSpeed Insights), and HTTP security header checks against a target URL while streaming progress via Server-Sent Events. Stores scan history in SQLite, renders Recharts breakdowns with PDF export, and uses Groq LLaMA 3.3 70B for prioritized fix cards.",
+    "status": "Live demo available",
+    "features": [
+      "Cheerio HTML parsing for title tags, meta descriptions, headings, alt text, and word count",
+      "Google PageSpeed Insights integration measuring Core Web Vitals (FCP, LCP, CLS, TBT, Speed Index)",
+      "Passive HTTP security checks for HTTPS, CSP, HSTS, and X-Frame-Options",
+      "Live stage-by-stage progress streamed over Server-Sent Events (SSE)",
+      "Interactive React dashboard with gauges, bar/donut Recharts visuals, and SQLite history",
+      "Groq LLaMA 3.3 70B fix cards prioritized by severity plus client-side jsPDF export"
+    ],
+    "stack": ["React 19", "Vite", "React Router", "Tailwind CSS 4", "Recharts", "jsPDF", "Node.js", "Express", "SQLite", "Groq"],
+    "flow": {
+      "stages": [
+        { "id": "url", "label": "Submit URL" },
+        { "id": "sse", "label": "Express SSE stream" },
+        { "id": "engines", "label": "SEO, PageSpeed & Security" },
+        { "id": "agg", "label": "Aggregated score & SQLite" },
+        { "id": "fixes", "label": "Groq LLaMA 3.3 fixes" },
+        { "id": "pdf", "label": "Dashboard & PDF export" }
+      ],
+      "errorBranch": null
+    },
+    "howToRun": [
+      { "label": "Clone repository", "cmd": "git clone https://github.com/sarveshdabke/Website-Scanner.git\ncd Website-Scanner" },
+      { "label": "Backend setup (Express + SQLite)", "cmd": "cd server\nnpm install\nnpm run dev" },
+      { "label": "Frontend setup (React + Vite)", "cmd": "cd client\nnpm install\nnpm run dev" }
+    ],
+    "preview": "dev-website-scanner-img3",
+    "images": [
+      "dev-website-scanner-img3",
+      "dev-website-scanner-img1",
+      "dev-website-scanner-img2",
+      "dev-website-scanner-img4",
+      "dev-website-scanner-img5",
+      "dev-website-scanner-img6",
+      "dev-website-scanner-img7",
+      "dev-website-scanner-img8",
+      "dev-website-scanner-img9"
+    ],
+    "live": {
+      "url": "https://website-scanner-brown-iota.vercel.app/",
+      "note": "Backend runs on Render's free tier: first scan after inactivity may take 30 to 60 seconds extra while the server wakes up."
+    },
+    "docsUrl": null,
+    "releases": [],
+    "credits": [],
+    "notes": [
+      "Render free-tier cold start: first scan after inactivity can take 30 to 60 seconds extra."
+    ],
+    "languages": [
+      { "name": "JavaScript", "bytes": 56074 },
+      { "name": "CSS", "bytes": 1779 },
+      { "name": "HTML", "bytes": 382 }
+    ],
+    "lastCommit": "2026-08-09",
+    "license": "MIT",
+    "fetchedAt": "2026-12-01",
+    "fetchedFromGitHub": true,
+    "ownerNotes": {
+      "hook": "",
+      "visuals": "",
+      "problem": "",
+      "architecture": "",
+      "challenges": "",
+      "results": ""
+    },
+    "stages": {
+      "hook": {
+        "provenance": ["measured", "design"],
+        "paragraphs": [
+          "Website Scanner checks any web address across three engines at once: SEO structure, PageSpeed performance, and HTTP security headers. Progress updates stream live into a dark React dashboard with score gauges and PDF reports.",
+          "Built with Express, SQLite, React 19, and Groq LLaMA 3.3 fixes, the project runs live on Vercel backed by Render. Nine screenshots document each audit chart and saved scan view."
+        ]
+      },
+      "visuals": {
+        "provenance": ["design"],
+        "paragraphs": [
+          "Nine repository images show the URL form, Server-Sent Events progress stages, score gauge, SEO audit, speed metrics, HTTP header checks, AI fixes, SQLite history, and PDF output. Live Vercel demo link is active with Render cold-start timing noted clearly."
+        ]
+      },
+      "problem": {
+        "provenance": ["design", "derived"],
+        "paragraphs": [
+          "Developers normally inspect page health across three detached tools: Lighthouse for vitals, source inspectors for meta tags, and standalone header tests for HTTPS defenses. None convert raw audit output into unified fixes.",
+          "Website Scanner puts all three audits behind one UrlInputForm.jsx bar and turns warnings into prioritized remediation cards. Security checks inspect public response headers passively without touching protected server endpoints."
+        ]
+      },
+      "architecture": {
+        "provenance": ["measured"],
+        "paragraphs": [
+          "Routing in server/routes/scanRoutes.js calls scanController.js, which coordinates seoService.js, performanceService.js, securityService.js, and groqService.js. Scan records store cleanly via database.js and scanModel.js in SQLite.",
+          "React 19 renders SeoReport.jsx, PerformanceReport.jsx, SecurityReport.jsx, AISolutions.jsx, and ScanHistory.jsx. Charts use Recharts in ScoreChart.jsx alongside client-side generatePDF.js downloads."
+        ]
+      },
+      "challenges": {
+        "provenance": ["measured", "derived"],
+        "paragraphs": [
+          "Running external PageSpeed requests, HTML scraping, and security checks one after another slows page audits down. Reading handleScan in scanController.js shows Promise.all executing all three services concurrently before computing overallScore.",
+          "Decoupling saveScan for synchronous SQLite writes while placing heavy LLM calls on handleAIAnalysis keeps core audit cards fast. Visitors view scores immediately instead of waiting on Groq token generation."
+        ]
+      },
+      "results": {
+        "provenance": ["measured", "design"],
+        "paragraphs": [
+          "Codebase size totals 56,074 bytes of JavaScript plus CSS and HTML files powering the live Vercel frontend. Known trade-offs stay documented honestly: initial Render free-tier wakes can pause first scans by 30 to 60 seconds."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "applypulse",
+    "name": "ApplyPulse",
+    "repoUrl": "https://github.com/sarveshdabke/ApplyPulse",
+    "oneLiner": "Single n8n workflow automating recruiter email classification, follow-up drafting, silent-rejection tracking, and weekly summaries.",
+    "summary": "Runs three scheduled and trigger-based flows inside one importable n8n workflow JSON connected to Google Sheets or local Excel files. Classifies incoming responses via Groq Llama 3.3 70B, prepares follow-ups on 7 to 21 day silent entries, and compiles a Monday digest log.",
+    "status": "n8n workflow complete",
+    "features": [
+      "Flow 1: Classifies recruiter replies into Rejection, Interview Scheduled, Assessment, Offer, or Generic Acknowledgment",
+      "Flow 1: Updates the matching company tracker row and marks messages processed",
+      "Flow 2: Daily 9 AM check drafts polite follow-ups for silent applications 7 to 21 days old (<2 follow-ups)",
+      "Flow 2: Marks entries 21+ days old with 2 follow-ups as Presumed Rejected",
+      "Flow 3: Weekly Monday 9 AM summary logs response rates, pending counts, interviews, and offers"
+    ],
+    "stack": ["n8n", "Groq Llama 3.3 70B", "Google Sheets API", "Excel (XLSX)", "JavaScript Code nodes"],
+    "flow": {
+      "stages": [
+        { "id": "flow1", "label": "Flow 1: Email trigger + AI classify" },
+        { "id": "tracker", "label": "Update tracker sheet" },
+        { "id": "flow2", "label": "Flow 2: Daily silent check (7-21d / 21+d)" },
+        { "id": "followup", "label": "Draft follow-up / Presumed Rejected" },
+        { "id": "flow3", "label": "Flow 3: Monday weekly digest log" }
+      ],
+      "errorBranch": null
+    },
+    "howToRun": [
+      { "label": "Clone & import into n8n", "cmd": "git clone https://github.com/sarveshdabke/ApplyPulse.git\ncd ApplyPulse" }
+    ],
+    "preview": "dev-applypulse-applypulse-automation",
+    "images": [
+      "dev-applypulse-applypulse-automation"
+    ],
+    "live": null,
+    "docsUrl": null,
+    "releases": [],
+    "credits": [],
+    "notes": [
+      "Uses a manual trigger for demo execution alongside Gmail trigger support for production.",
+      "Weekly digest currently logs summary metrics; Telegram/Email delivery is noted as a planned production extension."
+    ],
+    "languages": [],
+    "lastCommit": "2026-08-06",
+    "license": "MIT (per README)",
+    "fetchedAt": "2026-12-01",
+    "fetchedFromGitHub": true,
+    "ownerNotes": {
+      "hook": "",
+      "visuals": "",
+      "problem": "",
+      "architecture": "",
+      "challenges": "",
+      "results": ""
+    },
+    "stages": {
+      "hook": {
+        "provenance": ["design", "measured"],
+        "paragraphs": [
+          "ApplyPulse removes manual spreadsheet bookkeeping from job hunting via a unified n8n canvas. It reads recruiter emails, classifies replies using Groq, drafts overdue follow-ups, and logs silent ghosting without manual edits.",
+          "One exportable n8n workflow file runs all three scheduled triggers over shared Excel sheets in MockData. A complete canvas diagram shows every branch and schedule node cleanly."
+        ]
+      },
+      "visuals": {
+        "provenance": ["design"],
+        "paragraphs": [
+          "One high-resolution n8n workflow screenshot maps all three automated tracks operating over one tracker file. Source JSON and four sample Excel fixtures sit public on GitHub for safe offline runs."
+        ]
+      },
+      "problem": {
+        "provenance": ["design", "derived"],
+        "paragraphs": [
+          "Job searches create scattered inbox replies, irregular status emails, and ignored applications across weeks. Opening a sheet manually after every recruiter reply rarely sticks over a busy month.",
+          "ApplyPulse sorts inbound messages into five outcomes via Groq LLaMA 3.3 70B: Rejection, Interview Scheduled, Assessment, Offer, or Generic Acknowledgment. Scheduled sweeps then chase silent threads automatically."
+        ]
+      },
+      "architecture": {
+        "provenance": ["measured"],
+        "paragraphs": [
+          "One workflow file (ApplyPulse — Autonomous Job Application Response Tracker.json) hosts three independent triggers. Flow 1 ingests messages, Flow 2 runs daily at 9 AM for follow-ups, and Flow 3 compiles Monday digest stats.",
+          "JavaScript Code nodes compare dates across Excel sheets (Applications_Tracker.xlsx, Job_Tracker_Dummy_Data.xlsx, Mock_Inbox.xlsx, Digest_Log.xlsx). Nodes can also switch straight to Google Sheets API."
+        ]
+      },
+      "challenges": {
+        "provenance": ["design", "derived"],
+        "paragraphs": [
+          "Preventing repeat follow-up drafts when daily schedules fire requires strict idempotency. Marking handled messages processed and counting sent reminders stops Flows 1 and 2 from overwriting rows twice.",
+          "Separating normal hiring waits from stalled applications needed clear age rules. Rows sitting 7 to 21 days without two follow-ups trigger drafts, whereas 21+ day silent entries switch to Presumed Rejected."
+        ]
+      },
+      "results": {
+        "provenance": ["design", "measured"],
+        "paragraphs": [
+          "All three automation branches run inside one self-contained JSON export with zero external web servers needed. Planned README extensions add direct Telegram or email delivery for the Monday summary digest."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "ai-reputation-manager",
+    "name": "AI Reputation Manager",
+    "repoUrl": "https://github.com/sarveshdabke/Ai_Reputation_Manager",
+    "oneLiner": "Automated n8n pipeline that filters low-rated Excel reviews, drafts bounded replies with Groq Llama 3.3, and emails them for approval.",
+    "summary": "Ingests local business master and review workbooks inside n8n, keeping unprocessed rows rated below 3 stars. Uses Groq llama-3.3-70b-versatile to draft a reply capped at 70 words, dispatches an HTML approval email over Brevo SMTP, rewrites the workbook safely, and catches node failures via an Error Trigger.",
+    "status": "n8n workflow complete (no screenshots in repo)",
+    "features": [
+      "Reads MockData/Reviews.xlsx and Business_Master.xlsx via n8n binary nodes",
+      "Filters unprocessed reviews where rating < 3 and merges business metadata on shop_id",
+      "Calls Groq llama-3.3-70b-versatile to draft empathetic replies capped at 70 words",
+      "Sends complaint + draft reply to owner via Brevo SMTP for human review",
+      "Flips processed/alert_sent flags and rewrites the local Excel workbook",
+      "Root-level Error Trigger intercepts node crashes and emails administrator alerts"
+    ],
+    "stack": ["n8n", "Groq Llama 3.3 70B", "Brevo SMTP", "Excel (XLSX)"],
+    "flow": {
+      "stages": [
+        { "id": "trigger", "label": "Manual Trigger" },
+        { "id": "ingest", "label": "Read & Filter Reviews (<3 stars)" },
+        { "id": "draft", "label": "Groq LLM Draft (<=70 words)" },
+        { "id": "email", "label": "Brevo SMTP Approval Email" },
+        { "id": "sync", "label": "Mark Processed & Rewrite Excel" }
+      ],
+      "errorBranch": {
+        "from": "email",
+        "label": "Error Trigger catches node failures & emails admin alert"
+      }
+    },
+    "howToRun": [
+      { "label": "Clone & inspect workflow", "cmd": "git clone https://github.com/sarveshdabke/Ai_Reputation_Manager.git\ncd Ai_Reputation_Manager" },
+      { "label": "Run local n8n instance", "cmd": "npx n8n" }
+    ],
+    "preview": null,
+    "images": [],
+    "live": null,
+    "docsUrl": null,
+    "releases": [],
+    "credits": [],
+    "notes": [
+      "Repository contains workflow JSON and mock XLSX sheets only (no screenshots); rendered with a pipeline diagram drawn from the README.",
+      "Roadmap items in README (planned, not built): multi-language responses, Postgres/Airtable database replacement, Slack/Teams alerts, pre-send public approval step."
+    ],
+    "languages": [],
+    "lastCommit": "2026-07-05",
+    "license": "MIT",
+    "fetchedAt": "2026-12-01",
+    "fetchedFromGitHub": true,
+    "ownerNotes": {
+      "hook": "",
+      "visuals": "",
+      "problem": "",
+      "architecture": "",
+      "challenges": "",
+      "results": ""
+    },
+    "stages": {
+      "hook": {
+        "provenance": ["measured", "design"],
+        "paragraphs": [
+          "AI Reputation Manager monitors low-rated customer reviews inside n8n while keeping human review before anything publishes. Instead of auto-posting risky text directly, it drafts polite responses under 70 words and emails them for owner sign-off.",
+          "Built around review-automation-workflow.json, Groq llama-3.3-70b-versatile, and Brevo SMTP alerts, the repo operates cleanly over Excel sheets inside MockData."
+        ]
+      },
+      "visuals": {
+        "provenance": ["design", "measured"],
+        "paragraphs": [
+          "Zero UI images ship in this workflow repo, leaving only JSON nodes and Excel sheets on disk. Without repository screenshots, the pipeline diagram below draws directly from the three documented phases and Error Trigger."
+        ]
+      },
+      "problem": {
+        "provenance": ["design", "derived"],
+        "paragraphs": [
+          "Busy small businesses miss critical reviews buried in spreadsheets or delay replies after long shifts. Letting an unsupervised model publish public responses creates even bigger brand risk.",
+          "Filtering solely for unprocessed rows under three stars (rating < 3 and processed == false) narrows noise right away. Emailing the complaint beside its Groq draft puts final approval inside one message."
+        ]
+      },
+      "architecture": {
+        "provenance": ["measured"],
+        "paragraphs": [
+          "Data ingestion reads MockData/Reviews.xlsx and Business_Master.xlsx before parsing both sheets into JSON items. Merging on shop_id feeds the AI_Response_Generator LangChain agent node ahead of Brevo SMTP HTML dispatch.",
+          "Next, export steps flip processed and alert_sent booleans cleanly across handled rows. Final combine nodes join updated batches with untouched rows inside the workbook before overwriting the Excel file on disk."
+        ]
+      },
+      "challenges": {
+        "provenance": ["design", "derived"],
+        "paragraphs": [
+          "Writing filtered negative batches back over an Excel workbook risks deleting healthy ratings stored earlier in the sheet. Merging updated rows back alongside untouched entries via Merge5 and Combine_All_Rows_For_Export protects full history.",
+          "Batch jobs also fail silently if SMTP or Groq credentials expire between manual runs. Wiring a root Error Trigger sends unexpected node failures straight to the administrator email."
+        ]
+      },
+      "results": {
+        "provenance": ["measured", "design"],
+        "paragraphs": [
+          "Workflow JSON, error routing, and Excel mock sheets ship ready to import via npx n8n without extra backend services. Planned README roadmap items cover multi-language reply drafts, Postgres or Airtable storage, Slack alerts, and public approval steps."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "arogyalink",
+    "name": "Arogyalink",
+    "repoUrl": "https://github.com/sarveshdabke/Arogyalink-Flutter-Flask",
+    "oneLiner": "Three-role hospital and OPD appointment app in Flutter and Flask with token queues, bed tracking, JWT auth, and emailed PDF bills.",
+    "summary": "Connects patients, doctors, and hospital administrators across OPD bookings with automatic queue token generation, Google Maps hospital discovery, and ward-wise bed availability. Uses role-based JWT authentication in Flask with SQLite and SMTP email dispatch for encrypted doctor credentials, digital prescriptions, and bills.",
+    "status": "v1.0.0 APK release available",
+    "features": [
+      "Three distinct role portals: Patient, Doctor, and Hospital Admin",
+      "Patient OPD appointment booking with auto-generated queue token numbers",
+      "Registered hospital lookup on Google Maps and hospitalization referral flow",
+      "Hospital Admin document verification, doctor management, and ward-wise bed tracking",
+      "Doctor login credentials sent as encrypted PDF via email",
+      "Digital prescriptions and billing emailed directly to patients with in-app payment"
+    ],
+    "stack": ["Flutter", "Dart", "Flask", "Python", "SQLite", "JWT", "Google Maps API", "SMTP"],
+    "flow": {
+      "stages": [
+        { "id": "patient", "label": "Patient Registers / Map View" },
+        { "id": "book", "label": "Book OPD & Token Generated" },
+        { "id": "doctor", "label": "Doctor Reviews Appointment" },
+        { "id": "refer", "label": "Complete or Refer Ward" },
+        { "id": "hospital", "label": "Hospital Records & Beds" },
+        { "id": "bill", "label": "Prescription & Bill Emailed" },
+        { "id": "pay", "label": "Patient Pays Bill" }
+      ],
+      "errorBranch": null
+    },
+    "howToRun": [
+      { "label": "Backend setup (Flask)", "cmd": "cd arogyalink-backend\npip install -r requirements.txt\npython app.py" },
+      { "label": "Frontend setup (Flutter)", "cmd": "cd ../arogyalink\nflutter pub get\nflutter run" }
+    ],
+    "preview": "dev-arogyalink-patient_dashboard",
+    "images": [
+      "dev-arogyalink-patient_dashboard",
+      "dev-arogyalink-book_opd_appointment",
+      "dev-arogyalink-view_appointment",
+      "dev-arogyalink-map_view",
+      "dev-arogyalink-pay_bills",
+      "dev-arogyalink-hospital_admin_dashboard",
+      "dev-arogyalink-doctor_dashboard",
+      "dev-arogyalink-splash_screen"
+    ],
+    "live": null,
+    "docsUrl": null,
+    "releases": [
+      {
+        "tag": "v1.0.0",
+        "name": "ArogyaLink.apk",
+        "url": "https://github.com/sarveshdabke/Arogyalink-Flutter-Flask/releases/download/v1.0.0/ArogyaLink.apk",
+        "sizeMB": 60.7
+      }
+    ],
+    "credits": [
+      {
+        "role": "UI/UX Design (Figma)",
+        "name": "Sarvesh Dabke (per current README)",
+        "url": "https://github.com/sarveshdabke",
+        "status": "pending_owner_confirmation"
+      },
+      {
+        "role": "Images / screenshots note",
+        "name": "Sourced from Pinterest (per current README)",
+        "url": null,
+        "status": "pending_owner_confirmation"
+      }
+    ],
+    "notes": [
+      "Credits per current README: UI/UX design created in Figma by Sarvesh Dabke; application backend and Flutter client built by Sarvesh Dabke.",
+      "Screenshots note per current README: Images / screenshots sourced from Pinterest (display rights pending owner confirmation)."
+    ],
+    "languages": [
+      { "name": "Dart", "bytes": 621590 },
+      { "name": "Python", "bytes": 141758 },
+      { "name": "C++", "bytes": 25330 },
+      { "name": "CMake", "bytes": 19864 },
+      { "name": "HTML", "bytes": 1218 }
+    ],
+    "lastCommit": "2025-11-17",
+    "license": "MIT",
+    "fetchedAt": "2026-12-01",
+    "fetchedFromGitHub": true,
+    "ownerNotes": {
+      "hook": "",
+      "visuals": "",
+      "problem": "",
+      "architecture": "",
+      "challenges": "",
+      "results": ""
+    },
+    "stages": {
+      "hook": {
+        "provenance": ["measured", "design"],
+        "paragraphs": [
+          "Arogyalink connects patients, doctors, and hospital admins inside one mobile healthcare platform. It covers OPD token queues, Google Maps clinic search, ward bed tracking, and digital bills paired with a built v1.0.0 APK.",
+          "Spanning 236 repository files across Dart mobile views and Python Flask API routes, it is the largest multi-role application in this portfolio."
+        ]
+      },
+      "visuals": {
+        "provenance": ["design"],
+        "paragraphs": [
+          "Eight screenshots show Splash Screen, Patient Dashboard, Book OPD, Map View, View Appointment, Pay Bills, Doctor Dashboard, and Admin views beside the APK release. Current README credits Sarvesh Dabke in Figma and notes Pinterest screenshots."
+        ]
+      },
+      "problem": {
+        "provenance": ["design", "derived"],
+        "paragraphs": [
+          "Outpatient clinics often manage queue slips, bed counts, and billing counters across paper notebooks. Patients need clear maps to locate nearby clinics, grab queue numbers early, and pay bills online.",
+          "Arogyalink divides workflows across three role portals over one shared API. Patients discover hospitals and settle bills, doctors write prescriptions or referrals, and admins manage staff and ward beds."
+        ]
+      },
+      "architecture": {
+        "provenance": ["measured"],
+        "paragraphs": [
+          "Flask routing in arogyalink-backend/app.py mounts SQLAlchemy, Flask-Migrate, Mail, and five blueprints (auth, patient, admin, doctor, feedback). Signed HS256 JWT tokens in jwt_utils.py handle 24-hour user sessions.",
+          "Flutter client code inside arogyalink/lib/ groups screens by role over shared location_service.dart and api_service.dart helpers, building cleanly to Android APKs."
+        ]
+      },
+      "challenges": {
+        "provenance": ["measured", "derived"],
+        "paragraphs": [
+          "Onboarding doctors cleanly without exposing raw passwords demanded automated credential mailers. Creating encrypted PDF packets in credentials_pdf.py and sending them through Flask-Mail simplifies hospital sign-in.",
+          "Source files in app.py keep allow-all testing CORS active beside debug server flags. Replacing wildcard origins and rotating keys stays essential before live traffic."
+        ]
+      },
+      "results": {
+        "provenance": ["measured", "design"],
+        "paragraphs": [
+          "Repo stats record 621,590 bytes of Dart and 141,758 bytes of Python, built into a 60.7 MB Android APK. Next steps lock down production CORS origins and confirm screenshot display rights."
+        ]
+      }
+    }
+  }
+]
