@@ -145,7 +145,7 @@ Configure Vercel with:
 - **Output Directory:** `dist`
 - **Routing:** Single-page fallback rewrites are defined in [`app/vercel.json`](app/vercel.json).
 
-Once deployed, the owner can add the live deployment URL here and update metadata if desired.
+- **Live Site:** https://sarveshdabke-portfolio.vercel.app
 
 ## Credits & Licences
 
